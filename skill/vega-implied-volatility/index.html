@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vega and Implied Volatility: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Teaches implied volatility and vega: what implied volatility measures, how to turn it into a rough expected move, how vega sizes the effect of a volatility...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/vega-implied-volatility/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Vega and Implied Volatility: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Teaches implied volatility and vega: what implied volatility measures, how to turn it into a rough expected move, how vega sizes the effect of a volatility change on a premium, and why premiums often...">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/vega-implied-volatility/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Vega and Implied Volatility","name":"Vega and Implied Volatility","description":"Teaches implied volatility and vega: what implied volatility measures, how to turn it into a rough expected move, how vega sizes the effect of a volatility change on a premium, and why premiums often drop after earnings or other scheduled news (volatility crush). Use when someone asks \"what is implied volatility\", \"what is vega\", \"IV crush\", \"why did my option drop after earnings\", \"is IV high right now\", \"expected move from options\", or compares implied with historical volatility.","url":"https://asimcreative.github.io/options-learning-skills/skill/vega-implied-volatility/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"vega implied volatility, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/vega-implied-volatility/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Vega and Implied Volatility","item":"https://asimcreative.github.io/options-learning-skills/skill/vega-implied-volatility/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Vega and Implied Volatility</nav>
+<h1>Vega and Implied Volatility</h1>
+<p>Teaches implied volatility and vega: what implied volatility measures, how to turn it into a rough expected move, how vega sizes the effect of a volatility change on a premium, and why premiums often drop after earnings or other scheduled news (volatility crush). Use when someone asks &quot;what is implied volatility&quot;, &quot;what is vega&quot;, &quot;IV crush&quot;, &quot;why did my option drop after earnings&quot;, &quot;is IV high right now&quot;, &quot;expected move from options&quot;, or compares implied with historical volatility.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/vega-implied-volatility/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>Implied volatility is the market's price for movement. It is not a forecast that will come true; it is the number that, fed into a pricing model, matches what people are paying for the option today. Vega tells you how much the option's price changes if that number moves by one point. Together they explain the most common beginner shock in options: being right about direction and still losing money.</p>
+<h2 id="information-to-gather">Information to gather</h2>
+<ul><li>The option, its implied volatility (IV) and vega from the platform, with the date.</li><li>Days to expiry.</li><li>Any scheduled event before expiry: an earnings report, a central bank decision, a product launch, a court ruling. Ask the user to check the company's investor relations page or an official calendar for dates rather than relying on memory.</li><li>Whether the platform shows an IV rank or percentile, and how it defines it. Definitions differ.</li></ul>
+<h2 id="what-implied-volatility-means">What implied volatility means</h2>
+<p>IV is quoted as an annualised percentage. A rough rule turns it into a one standard deviation move over a period, under the model's assumptions:</p>
+<pre><code class="language-text">expected move ~ price x IV x sqrt(days / 365)</code></pre>
+<p>Hypothetical: underlying at 200, IV of 30%, 30 days left. 200 x 0.30 x sqrt(30/365) = 200 x 0.30 x 0.287 = about 17. The options market is pricing a typical move of about 17 either way by expiry. Some platforms use trading days (often 252) instead of 365; the answer shifts slightly.</p>
+<p>Teach the limits clearly: real returns have fatter tails than this model, a &quot;one standard deviation&quot; range is breached regularly, and IV is a price that includes fear and demand, not only expected movement.</p>
+<h2 id="implied-versus-historical-volatility">Implied versus historical volatility</h2>
+<ul><li><strong>Historical (realised) volatility</strong> measures how much the underlying actually moved over a past window.</li><li><strong>Implied volatility</strong> is what option prices assume for the future.</li></ul>
+<p>When implied is above recent realised, options are priced for more movement than has been happening, and the reverse. That gap is information, not a signal to trade. Events, regime changes and supply and demand for options all explain it.</p>
+<h2 id="vega-in-plain-words">Vega in plain words</h2>
+<p>Vega is the change in option price for a one percentage point change in IV. Hypothetical: a call priced 5.00 with vega 0.20 and IV 40%.</p>
+<ul><li>IV rises to 45%: price rises by about 5 x 0.20 = 1.00, to about 6.00.</li><li>IV falls to 30%: price falls by about 10 x 0.20 = 2.00, to about 3.00.</li></ul>
+<p>Patterns to confirm on a chain:</p>
+<ul><li>Vega is largest for at-the-money options.</li><li>Longer-dated options have more vega than short-dated ones: a point of IV over a year matters more than over a week.</li><li>Bought options have positive vega; sold options have negative vega.</li></ul>
+<h2 id="volatility-crush-after-events">Volatility crush after events</h2>
+<p>Before a scheduled event, IV on near-dated options is often raised, because the event could move the price a lot. After the news is out, that uncertainty is gone and IV usually falls back. The premium falls with it.</p>
+<p>Worked example, hypothetical numbers:</p>
+<pre><code class="language-text">before earnings: stock 100, 100 call at 6.00, IV 70%, vega 0.10
+after earnings:  stock 104, IV 35%
+delta effect:    about +0.52 x 4 = +2.08
+vega effect:     about -35 x 0.10 = -3.50
+rough new price: 6.00 + 2.08 - 3.50 = about 4.58</code></pre>
+<p>The stock rose 4% and the call lost about a quarter of its value. The market had priced a move larger than the one that happened. The estimate is rough because delta and vega both shift during the change; it is meant to show which force was bigger.</p>
+<p>Ask the user, before any event trade they are studying: what move is priced in, and what happens to their position if the move is smaller than that?</p>
+<h2 id="skew-briefly">Skew, briefly</h2>
+<p>IV is not the same across strikes. In many equity markets, out-of-the-money puts carry higher IV than out-of-the-money calls, reflecting demand for crash protection. Other markets show different shapes. Teach the user to plot IV against strike for one expiry and describe the shape, rather than assuming one.</p>
+<h2 id="mistakes-to-watch-for">Mistakes to watch for</h2>
+<ul><li>Calling an option &quot;cheap&quot; because the premium is a small number. Compare IV, not price.</li><li>Treating IV rank as a reason to sell. High IV often exists because the risk is real.</li><li>Forgetting that a spread's vega is the sum of its legs, which can be small or even the opposite sign to the user's guess.</li><li>Reading the expected move as a range the price will stay inside.</li></ul>
+<h2 id="boundaries">Boundaries</h2>
+<p>The agent explains volatility and runs the arithmetic. It does not say whether volatility is too high or too low and does not suggest event trades. Option prices around events can change very fast, and losses can be total for buyers and large for sellers. Encourage the user to confirm decisions with a licensed professional.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill vega-implied-volatility</code></pre><p>Or copy the <code>skills/vega-implied-volatility</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#information-to-gather">Information to gather</a></li><li><a href="#what-implied-volatility-means">What implied volatility means</a></li><li><a href="#implied-versus-historical-volatility">Implied versus historical volatility</a></li><li><a href="#vega-in-plain-words">Vega in plain words</a></li><li><a href="#volatility-crush-after-events">Volatility crush after events</a></li><li><a href="#skew-briefly">Skew, briefly</a></li><li><a href="#mistakes-to-watch-for">Mistakes to watch for</a></li><li><a href="#boundaries">Boundaries</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../cash-secured-put-learning/">Cash-Secured Put Learning</a></li><li><a href="../covered-call-learning/">Covered Call Learning</a></li><li><a href="../delta-explained/">Delta Explained</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../gamma-explained/">Gamma Explained</a></li><li><a href="../naked-option-selling-risks/">Naked Option Selling Risks</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../option-premium-breakdown/">Option Premium Breakdown</a></li><li><a href="../options-chain-reading/">Options Chain Reading</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../options-trade-risk-review/">Options Trade Risk Review</a></li><li><a href="../payoff-diagram-builder/">Payoff Diagram Builder</a></li><li><a href="../straddle-strangle-learning/">Straddle and Strangle Learning</a></li><li><a href="../theta-time-decay/">Theta and Time Decay</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

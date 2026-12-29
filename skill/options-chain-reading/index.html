@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Options Chain Reading: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Walks a learner through an option chain column by column: bid, ask, last, mark, volume, open interest, implied volatility and Greeks, then judges liquidity...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/options-chain-reading/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Options Chain Reading: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Walks a learner through an option chain column by column: bid, ask, last, mark, volume, open interest, implied volatility and Greeks, then judges liquidity and the real cost of crossing the spread....">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/options-chain-reading/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Options Chain Reading","name":"Options Chain Reading","description":"Walks a learner through an option chain column by column: bid, ask, last, mark, volume, open interest, implied volatility and Greeks, then judges liquidity and the real cost of crossing the spread. Use when someone asks \"how do I read an option chain\", \"what is open interest\", \"bid ask spread on options\", \"why did my order not fill\", \"what does volume mean on options\", or pastes a chain screenshot and wants it explained.","url":"https://asimcreative.github.io/options-learning-skills/skill/options-chain-reading/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"options chain reading, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/options-chain-reading/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Options Chain Reading","item":"https://asimcreative.github.io/options-learning-skills/skill/options-chain-reading/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Options Chain Reading</nav>
+<h1>Options Chain Reading</h1>
+<p>Walks a learner through an option chain column by column: bid, ask, last, mark, volume, open interest, implied volatility and Greeks, then judges liquidity and the real cost of crossing the spread. Use when someone asks &quot;how do I read an option chain&quot;, &quot;what is open interest&quot;, &quot;bid ask spread on options&quot;, &quot;why did my order not fill&quot;, &quot;what does volume mean on options&quot;, or pastes a chain screenshot and wants it explained.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/options-chain-reading/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>An option chain is a table of every listed contract for one underlying, grouped by expiry. It packs a lot onto one screen and most platforms lay it out differently. This skill teaches a learner to read any chain in a fixed order and to spot contracts that are expensive to trade simply because few people trade them.</p>
+<h2 id="get-the-right-screen-first">Get the right screen first</h2>
+<p>Ask the user to share, as text or a screenshot:</p>
+<ul><li>The underlying and its current price.</li><li>One expiry date only. Chains with many expiries open at once are hard to teach from.</li><li>The column headers exactly as their platform shows them. Names differ: &quot;mark&quot;, &quot;mid&quot; and &quot;theo&quot; can mean similar or different things depending on the platform, so confirm in the platform's help page.</li><li>Whether the data is live or delayed. Many free feeds are delayed; teaching from stale quotes leads to wrong conclusions.</li></ul>
+<h2 id="layout">Layout</h2>
+<p>Most chains put calls on the left, puts on the right, and strikes down the middle. Some show calls and puts in separate tabs. Many shade in-the-money rows. Ask the user which side is which on their screen before reading numbers.</p>
+<h2 id="columns-in-reading-order">Columns in reading order</h2>
+<ol><li><strong>Strike.</strong> Find the row nearest the underlying price. That is the at-the-money area; most learning starts there.</li><li><strong>Bid.</strong> The best price someone is currently willing to pay. If you sell at market, this is roughly what you get.</li><li><strong>Ask.</strong> The best price someone is currently willing to sell at. If you buy at market, this is roughly what you pay.</li><li><strong>Spread.</strong> Ask minus bid. This is a cost paid on the way in and again on the way out.</li><li><strong>Mark or mid.</strong> Usually the midpoint of bid and ask. It is a reference, not a price you are promised.</li><li><strong>Last.</strong> The price of the most recent trade. It may be hours old. Do not value a position from it.</li><li><strong>Volume.</strong> Contracts traded today. Resets each session.</li><li><strong>Open interest.</strong> Contracts still open at the end of the previous session. It is commonly updated once a day, so it does not move during the session.</li><li><strong>Implied volatility.</strong> The volatility figure that makes a pricing model match the option's price. Teach it in vega-implied-volatility.</li><li><strong>Greeks.</strong> Delta, gamma, theta, vega, shown by some platforms. Each has its own skill here.</li></ol>
+<h2 id="judge-liquidity">Judge liquidity</h2>
+<p>Have the user look at three things for the contract they are curious about:</p>
+<ul><li><strong>Spread as a share of the mid.</strong> Hypothetical: bid 1.00, ask 1.20, mid 1.10. The spread is 0.20, about 18% of the mid. Buying at the ask and selling straight back at the bid would lose 0.20 per unit, or 20 per contract with a multiplier of 100, before fees. Compare a contract with bid 4.95 and ask 5.00: the spread is about 1% of the mid.</li><li><strong>Open interest and volume.</strong> Both near zero suggests few others trade it. Wide spreads and partial fills are likely, and exiting in a hurry may be costly.</li><li><strong>Distance from the money and time to expiry.</strong> Far out-of-the-money strikes and far-off expiries often have thinner markets.</li></ul>
+<p>There is no single threshold for &quot;liquid enough&quot;. It depends on the size the user plans to trade and the underlying. Teach the user to calculate the round-trip spread cost in money and decide whether they would accept it.</p>
+<h2 id="placing-orders-on-thin-contracts-teaching-only">Placing orders on thin contracts (teaching only)</h2>
+<p>Explain why many experienced traders use limit orders on options rather than market orders: a market order on a wide spread can fill far from the mid. A common learning approach is to place a limit near the mid and adjust in small steps. The agent explains this; it does not place or change any order. Order types and how they behave around the open and close vary by broker, so tell the user to read their broker's order type guide.</p>
+<h2 id="common-misreadings">Common misreadings</h2>
+<ul><li>Treating &quot;last&quot; as the current price.</li><li>Reading a rise in volume as buying. Every trade has a buyer and a seller. Volume says activity happened, not which way.</li><li>Reading high open interest as a signal of where price &quot;must&quot; go. It shows open contracts, not a forecast.</li><li>Comparing implied volatility across different expiries as if they were the same thing. Each expiry has its own level.</li><li>Forgetting the multiplier when reading the spread: 0.10 wide is 10 per contract on a 100 multiplier.</li></ul>
+<h2 id="practice-exercise">Practice exercise</h2>
+<p>Ask the user to pick one expiry and fill in this table for three strikes: one in, one at and one out of the money.</p>
+<pre><code class="language-text">strike | side | bid | ask | spread | spread % of mid | volume | open interest | IV</code></pre>
+<p>Then ask: which contract is cheapest to get in and out of, and how much would one round trip cost in money? If their answer matches the arithmetic, they can read a chain. Suggest payoff-diagram-builder next to see what one of these contracts pays at expiry.</p>
+<h2 id="boundaries">Boundaries</h2>
+<p>The agent explains the screen. It does not tell the user which contract to trade. All examples here are hypothetical; trading options carries a real risk of losing money.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill options-chain-reading</code></pre><p>Or copy the <code>skills/options-chain-reading</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#get-the-right-screen-first">Get the right screen first</a></li><li><a href="#layout">Layout</a></li><li><a href="#columns-in-reading-order">Columns in reading order</a></li><li><a href="#judge-liquidity">Judge liquidity</a></li><li><a href="#placing-orders-on-thin-contracts-teaching-only">Placing orders on thin contracts (teaching only)</a></li><li><a href="#common-misreadings">Common misreadings</a></li><li><a href="#practice-exercise">Practice exercise</a></li><li><a href="#boundaries">Boundaries</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../cash-secured-put-learning/">Cash-Secured Put Learning</a></li><li><a href="../covered-call-learning/">Covered Call Learning</a></li><li><a href="../delta-explained/">Delta Explained</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../gamma-explained/">Gamma Explained</a></li><li><a href="../naked-option-selling-risks/">Naked Option Selling Risks</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../option-premium-breakdown/">Option Premium Breakdown</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../options-trade-risk-review/">Options Trade Risk Review</a></li><li><a href="../payoff-diagram-builder/">Payoff Diagram Builder</a></li><li><a href="../straddle-strangle-learning/">Straddle and Strangle Learning</a></li><li><a href="../theta-time-decay/">Theta and Time Decay</a></li><li><a href="../vega-implied-volatility/">Vega and Implied Volatility</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

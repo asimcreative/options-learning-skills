@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naked Option Selling Risks: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Explains, with stress tests, why selling options without the shares, cash or a protective option behind them carries large or unlimited loss: gap scenarios,...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/naked-option-selling-risks/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Naked Option Selling Risks: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Explains, with stress tests, why selling options without the shares, cash or a protective option behind them carries large or unlimited loss: gap scenarios, margin that grows as the trade goes wrong,...">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/naked-option-selling-risks/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Naked Option Selling Risks","name":"Naked Option Selling Risks","description":"Explains, with stress tests, why selling options without the shares, cash or a protective option behind them carries large or unlimited loss: gap scenarios, margin that grows as the trade goes wrong, forced liquidation, short squeezes and the \"small wins, rare huge loss\" pattern. Use when someone asks \"is selling naked options safe\", \"how much can I lose selling a naked call\", \"uncovered options risk\", \"why did my margin requirement jump\", \"selling options for income\", or is thinking about short options without cover.","url":"https://asimcreative.github.io/options-learning-skills/skill/naked-option-selling-risks/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"naked option selling risks, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/naked-option-selling-risks/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Naked Option Selling Risks","item":"https://asimcreative.github.io/options-learning-skills/skill/naked-option-selling-risks/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Naked Option Selling Risks</nav>
+<h1>Naked Option Selling Risks</h1>
+<p>Explains, with stress tests, why selling options without the shares, cash or a protective option behind them carries large or unlimited loss: gap scenarios, margin that grows as the trade goes wrong, forced liquidation, short squeezes and the &quot;small wins, rare huge loss&quot; pattern. Use when someone asks &quot;is selling naked options safe&quot;, &quot;how much can I lose selling a naked call&quot;, &quot;uncovered options risk&quot;, &quot;why did my margin requirement jump&quot;, &quot;selling options for income&quot;, or is thinking about short options without cover.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/naked-option-selling-risks/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>Selling an option without owning the underlying, holding the cash to buy it, or holding another option to cap the loss is called selling naked or uncovered. The seller collects a premium that is fixed and small. The loss is not fixed. For a naked call it has no upper limit. This skill does not teach how to sell naked options. It teaches the learner to measure the risk honestly, so they understand why brokers restrict this and why many professionals avoid it or size it with great care.</p>
+<h2 id="open-with-these-questions">Open with these questions</h2>
+<ul><li>Which position the user has in mind: naked call, naked put, or a short straddle or strangle (selling both).</li><li>Whether they already hold such a position. If yes, focus on understanding the current risk and steer them to their broker's margin page and a licensed professional. The agent does not manage, adjust or close the position.</li><li>Their account size and how much the position could lose under the stress tests below.</li><li>Their broker's margin rules for uncovered options. These differ by broker, product and country and can change without notice. The agent must not state margin numbers from memory.</li></ul>
+<h2 id="why-the-payoff-is-lopsided">Why the payoff is lopsided</h2>
+<p>At expiry, per unit:</p>
+<pre><code class="language-text">short call result = premium - max(0, S - K)    -&gt; no floor as S rises
+short put result  = premium - max(0, K - S)    -&gt; worst at S = 0</code></pre>
+<p>Hypothetical naked call: stock at 100, sell one 110 call for 1.50, multiplier 100. Maximum gain is 150.</p>
+<div class="table"><table><thead><tr><th>Stock at expiry</th><th>Result</th></tr></thead><tbody><tr><td>105</td><td>+150</td></tr><tr><td>111.50</td><td>0</td></tr><tr><td>130</td><td>-1,850</td></tr><tr><td>160</td><td>-4,850</td></tr><tr><td>200</td><td>-8,850</td></tr></tbody></table></div>
+<p>There is no row where the loss stops. A takeover bid, a surprise result or a crowded short squeeze can move a stock far past any strike in one session.</p>
+<h2 id="stress-test-the-position">Stress-test the position</h2>
+<p>Ask the user to fill in this table for their idea, using moves they choose and say out loud are plausible for this underlying, including at least one that feels extreme:</p>
+<pre><code class="language-text">scenario                         | underlying price | position loss | % of account
+overnight gap 10% against        |                  |               |
+overnight gap 25% against        |                  |               |
+worst one-day move on record     |                  |               |
+IV doubles, price unchanged      |                  |               |</code></pre>
+<p>Two lessons usually follow. First, losses at the extreme rows are many times the premium. Second, the volatility row shows a paper loss even without any price move, because the option's price rises when implied volatility rises.</p>
+<h2 id="margin-works-against-the-seller">Margin works against the seller</h2>
+<ul><li>Uncovered positions need margin, and the requirement usually grows as the position moves against the seller. The cash buffer shrinks at the same moment the requirement rises.</li><li>If the account cannot meet a margin call, the broker may close positions without asking, at whatever price is available, often at the worst time.</li><li>Brokers can raise requirements during volatile periods. A position that fit yesterday may not fit tomorrow.</li></ul>
+<p>Ask the user to find, in writing from their broker: how margin on uncovered options is calculated, when a call is issued, how long they have to meet it, and whether the broker may liquidate first.</p>
+<h2 id="the-pattern-behind-quot-income-quot">The pattern behind &quot;income&quot;</h2>
+<p>Selling far out-of-the-money options wins most of the time and pays a little each time. Then, occasionally, one loss erases many months of gains, or more. A long run of wins tells the learner little about the size of the next loss. Avoid any claim that a high win rate makes this safe. The useful question is: &quot;Can this account survive the worst plausible move, and the one after it?&quot;</p>
+<h2 id="specific-hazards">Specific hazards</h2>
+<ul><li><strong>Short calls and borrowing.</strong> If a naked call is assigned, the account becomes short shares. Short shares may face borrowing fees, recall, and dividend payments owed to the lender.</li><li><strong>Early assignment</strong> on American-style options can arrive any day.</li><li><strong>Liquidity drains in stress.</strong> Spreads widen sharply when the market is moving, so closing costs rise exactly when the seller wants out.</li><li><strong>Trading halts.</strong> If the underlying halts, the option may not be closable until it reopens, often at a very different price.</li><li><strong>Index and futures options.</strong> Contract sizes can be large, so one contract can carry very large exposure. Read the specification.</li></ul>
+<h2 id="safer-ways-to-learn-the-same-idea">Safer ways to learn the same idea</h2>
+<p>Point the learner to versions with a cap on loss, while being clear they still lose money when wrong:</p>
+<ul><li>Buy a further option to turn a naked short into a vertical spread. See vertical-spread-learning.</li><li>Sell puts only with full cash set aside. See cash-secured-put-learning.</li><li>Sell calls only against shares already owned. See covered-call-learning.</li><li>Practice in a paper account first. See options-paper-trading-plan.</li></ul>
+<h2 id="boundaries">Boundaries</h2>
+<p>The agent explains and stress-tests. It never recommends selling uncovered options, never sizes such a trade, and never places, adjusts or closes positions. Naked option selling can lose more than the account holds. Brokers restrict it for that reason. The user should read their broker's risk disclosure and speak with a licensed professional before going near it with real money.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill naked-option-selling-risks</code></pre><p>Or copy the <code>skills/naked-option-selling-risks</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#open-with-these-questions">Open with these questions</a></li><li><a href="#why-the-payoff-is-lopsided">Why the payoff is lopsided</a></li><li><a href="#stress-test-the-position">Stress-test the position</a></li><li><a href="#margin-works-against-the-seller">Margin works against the seller</a></li><li><a href="#the-pattern-behind-quot-income-quot">The pattern behind &amp;quot;income&amp;quot;</a></li><li><a href="#specific-hazards">Specific hazards</a></li><li><a href="#safer-ways-to-learn-the-same-idea">Safer ways to learn the same idea</a></li><li><a href="#boundaries">Boundaries</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../cash-secured-put-learning/">Cash-Secured Put Learning</a></li><li><a href="../covered-call-learning/">Covered Call Learning</a></li><li><a href="../delta-explained/">Delta Explained</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../gamma-explained/">Gamma Explained</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../option-premium-breakdown/">Option Premium Breakdown</a></li><li><a href="../options-chain-reading/">Options Chain Reading</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../options-trade-risk-review/">Options Trade Risk Review</a></li><li><a href="../payoff-diagram-builder/">Payoff Diagram Builder</a></li><li><a href="../straddle-strangle-learning/">Straddle and Strangle Learning</a></li><li><a href="../theta-time-decay/">Theta and Time Decay</a></li><li><a href="../vega-implied-volatility/">Vega and Implied Volatility</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

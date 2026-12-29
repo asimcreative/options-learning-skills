@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theta and Time Decay: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Explains theta and time decay: how much value an option loses per day with nothing else changing, why decay is uneven and speeds up for near-the-money...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/theta-time-decay/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Theta and Time Decay: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Explains theta and time decay: how much value an option loses per day with nothing else changing, why decay is uneven and speeds up for near-the-money options close to expiry, how weekends and quiet...">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/theta-time-decay/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Theta and Time Decay","name":"Theta and Time Decay","description":"Explains theta and time decay: how much value an option loses per day with nothing else changing, why decay is uneven and speeds up for near-the-money options close to expiry, how weekends and quiet days are treated, and what decay means for buyers and sellers. Use when someone asks \"what is theta\", \"why is my option losing value every day\", \"time decay explained\", \"does theta speed up near expiry\", \"how much do I lose per day holding this option\", or is weighing short-dated against longer-dated options.","url":"https://asimcreative.github.io/options-learning-skills/skill/theta-time-decay/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"theta time decay, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/theta-time-decay/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Theta and Time Decay","item":"https://asimcreative.github.io/options-learning-skills/skill/theta-time-decay/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Theta and Time Decay</nav>
+<h1>Theta and Time Decay</h1>
+<p>Explains theta and time decay: how much value an option loses per day with nothing else changing, why decay is uneven and speeds up for near-the-money options close to expiry, how weekends and quiet days are treated, and what decay means for buyers and sellers. Use when someone asks &quot;what is theta&quot;, &quot;why is my option losing value every day&quot;, &quot;time decay explained&quot;, &quot;does theta speed up near expiry&quot;, &quot;how much do I lose per day holding this option&quot;, or is weighing short-dated against longer-dated options.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/theta-time-decay/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>An option is a wasting asset. Each day that passes without the move the buyer hoped for, part of the time value disappears. Theta is the estimate of how much. Buyers pay it, sellers collect it, and neither gets it for free. This skill helps a learner measure decay on their own contracts and see why it is not a straight line.</p>
+<h2 id="inputs">Inputs</h2>
+<ul><li>The option, its premium, its theta from the platform and the date.</li><li>Days left to expiry.</li><li>How the platform quotes theta: per share or per contract, per calendar day or per trading day. Platforms differ, so ask the user to check the help page. This one detail causes many wrong conclusions.</li><li>How much of the premium is time value. Use option-premium-breakdown if the user has not split it yet.</li></ul>
+<h2 id="reading-the-number">Reading the number</h2>
+<p>Theta is usually shown as a negative number for a bought option. Hypothetical: theta -0.05 on a call priced at 2.00, multiplier 100.</p>
+<ul><li>With the underlying price and implied volatility unchanged, the option is expected to lose about 0.05 per unit over one day, or about 5 per contract.</li><li>A seller of the same option has a theta of about +0.05 per unit: they gain that amount per day if nothing else moves.</li></ul>
+<p>&quot;If nothing else moves&quot; is the key phrase. In real markets, the underlying and volatility move every day, and their effects are often larger than theta.</p>
+<h2 id="why-decay-is-uneven">Why decay is uneven</h2>
+<p>Teach these patterns, and have the user check them by comparing the same strike across several expiries on a chain:</p>
+<ul><li><strong>Near the money, decay speeds up into expiry.</strong> A large share of an at-the-money option's time value is lost in the final weeks. The last few days can see the fastest daily losses.</li><li><strong>Far out of the money, decay can look small in money terms</strong> because there is little value left, but as a share of the remaining premium it can be large.</li><li><strong>Deep in the money, time value is small</strong>, so theta is small too.</li><li><strong>Higher implied volatility means more time value, and so more to decay.</strong></li></ul>
+<p>A simple teaching picture is that time value for an at-the-money option shrinks roughly with the square root of time left, which is why the curve steepens at the end. Present it as a model shape, not a promise.</p>
+<h2 id="weekends-and-holidays">Weekends and holidays</h2>
+<p>Pricing models and platforms treat non-trading days in different ways. Some spread decay over calendar days; some over trading days; market prices often adjust ahead of a weekend. The practical lesson: do not expect to collect three days of theta as a free gain over a weekend, and do not plan around a precise weekend effect. The user should observe their own platform's behaviour.</p>
+<h2 id="buyer-and-seller-views">Buyer and seller views</h2>
+<div class="table"><table><thead><tr><th></th><th>Buyer of an option</th><th>Seller of an option</th></tr></thead><tbody><tr><td>Theta</td><td>Negative: pays decay</td><td>Positive: collects decay</td></tr><tr><td>Needs</td><td>A move large enough and soon enough to beat decay</td><td>The underlying to move less than the premium implies</td></tr><tr><td>Worst case</td><td>Loses the premium paid</td><td>Can lose far more than the premium collected</td></tr></tbody></table></div>
+<p>A seller &quot;earning theta&quot; is being paid to carry risk, mainly gamma and gap risk. Positive theta does not mean a position is safe. See naked-option-selling-risks.</p>
+<h2 id="cost-of-waiting-worked-example">Cost of waiting: worked example</h2>
+<p>Hypothetical at-the-money call bought at 4.00 with 45 days left. Say the user expects a move but is unsure when. Ask them to estimate the time value left at several dates using their platform's analysis tool, or a pricing calculator, with the underlying unchanged:</p>
+<pre><code class="language-text">days left | modelled option value (underlying unchanged)
+45        | 4.00
+30        | ?
+15        | ?
+5         | ?</code></pre>
+<p>Filling this in from their own tool shows how much the idea costs per week of waiting. It also shows why choosing an expiry that leaves time beyond the expected move matters for a buyer.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li>Multiplying today's theta by the days left to get total decay. Theta changes daily, so this underestimates late decay for near-the-money options.</li><li>Ignoring theta on long-dated options because it looks small per day. Over months it adds up.</li><li>Blaming theta for every loss. Often implied volatility fell or the underlying moved the wrong way; check all three.</li><li>Choosing very short expiries because they are cheap. They are cheap because there is little time for the move, and gamma and decay are both at their most intense.</li></ul>
+<h2 id="learner-checks">Learner checks</h2>
+<ol><li>Is the user's theta per share or per contract, per calendar or trading day?</li><li>If nothing moves for a week, roughly how much would the position lose or gain?</li><li>Why does the same strike decay faster in its final two weeks than two months before?</li></ol>
+<h2 id="boundaries">Boundaries</h2>
+<p>The agent explains decay and helps with arithmetic. It does not pick expiries or tell the user to buy or sell. Model estimates can differ from real prices. Options can lose their full value; trading decisions belong to the user, ideally with advice from a licensed professional.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill theta-time-decay</code></pre><p>Or copy the <code>skills/theta-time-decay</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#inputs">Inputs</a></li><li><a href="#reading-the-number">Reading the number</a></li><li><a href="#why-decay-is-uneven">Why decay is uneven</a></li><li><a href="#weekends-and-holidays">Weekends and holidays</a></li><li><a href="#buyer-and-seller-views">Buyer and seller views</a></li><li><a href="#cost-of-waiting-worked-example">Cost of waiting: worked example</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#learner-checks">Learner checks</a></li><li><a href="#boundaries">Boundaries</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../cash-secured-put-learning/">Cash-Secured Put Learning</a></li><li><a href="../covered-call-learning/">Covered Call Learning</a></li><li><a href="../delta-explained/">Delta Explained</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../gamma-explained/">Gamma Explained</a></li><li><a href="../naked-option-selling-risks/">Naked Option Selling Risks</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../option-premium-breakdown/">Option Premium Breakdown</a></li><li><a href="../options-chain-reading/">Options Chain Reading</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../options-trade-risk-review/">Options Trade Risk Review</a></li><li><a href="../payoff-diagram-builder/">Payoff Diagram Builder</a></li><li><a href="../straddle-strangle-learning/">Straddle and Strangle Learning</a></li><li><a href="../vega-implied-volatility/">Vega and Implied Volatility</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

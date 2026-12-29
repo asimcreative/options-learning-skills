@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Straddle and Strangle Learning: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Teaches straddles and strangles, the positions that bet on the size of a move rather than its direction: long versions that need a big move to pay for two...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/straddle-strangle-learning/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Straddle and Strangle Learning: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Teaches straddles and strangles, the positions that bet on the size of a move rather than its direction: long versions that need a big move to pay for two premiums, short versions with large or...">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/straddle-strangle-learning/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Straddle and Strangle Learning","name":"Straddle and Strangle Learning","description":"Teaches straddles and strangles, the positions that bet on the size of a move rather than its direction: long versions that need a big move to pay for two premiums, short versions with large or unlimited loss, two breakevens, the link to the market's priced-in move, and why they are common around earnings. Use when someone asks \"what is a straddle\", \"long strangle vs straddle\", \"how to trade earnings with options\", \"how big a move do I need for a straddle\", \"short strangle risk\", or wants to study volatility positions.","url":"https://asimcreative.github.io/options-learning-skills/skill/straddle-strangle-learning/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"straddle strangle learning, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/straddle-strangle-learning/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Straddle and Strangle Learning","item":"https://asimcreative.github.io/options-learning-skills/skill/straddle-strangle-learning/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Straddle and Strangle Learning</nav>
+<h1>Straddle and Strangle Learning</h1>
+<p>Teaches straddles and strangles, the positions that bet on the size of a move rather than its direction: long versions that need a big move to pay for two premiums, short versions with large or unlimited loss, two breakevens, the link to the market's priced-in move, and why they are common around earnings. Use when someone asks &quot;what is a straddle&quot;, &quot;long strangle vs straddle&quot;, &quot;how to trade earnings with options&quot;, &quot;how big a move do I need for a straddle&quot;, &quot;short strangle risk&quot;, or wants to study volatility positions.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/straddle-strangle-learning/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>A straddle is a call and a put on the same underlying, same expiry, same strike. A strangle uses a call above the price and a put below it. Bought, they profit from a large move in either direction. Sold, they profit if the price stays inside a range. In both cases, the learner is really trading the size of the move against what the market has already priced in. This skill teaches the arithmetic and the risks of each side.</p>
+<h2 id="gather">Gather</h2>
+<ul><li>Underlying price, expiry, and the strikes and premiums of each leg (mids for learning, bid and ask for real costs).</li><li>Multiplier and fees.</li><li>Any scheduled event before expiry, with the date from an official source.</li><li>Implied volatility of each leg. Read vega-implied-volatility first if the user is new to it.</li></ul>
+<h2 id="the-shapes">The shapes</h2>
+<pre><code class="language-text">long straddle (strike K, total premium P):
+    breakevens = K - P and K + P
+    max loss   = P (if price ends exactly at K)
+    max gain   = unlimited above, large below (down to price zero)
+
+long strangle (put strike Kp &lt; call strike Kc, total premium P):
+    breakevens = Kp - P and Kc + P
+    max loss   = P (if price ends between Kp and Kc)
+
+short straddle or strangle: the mirror image
+    max gain   = P
+    max loss   = unlimited above, large below</code></pre>
+<h2 id="worked-example-long-straddle-before-an-event">Worked example: long straddle before an event</h2>
+<p>Hypothetical: stock at 80. Buy 80 call at 4.00 and 80 put at 3.60, multiplier 100. Total premium 7.60, or 760 per straddle.</p>
+<div class="table"><table><thead><tr><th>Price at expiry</th><th>Call</th><th>Put</th><th>Total per unit</th><th>Per straddle</th></tr></thead><tbody><tr><td>65</td><td>0</td><td>15.00</td><td>+7.40</td><td>+740</td></tr><tr><td>72.40</td><td>0</td><td>7.60</td><td>0</td><td>0</td></tr><tr><td>80</td><td>0</td><td>0</td><td>-7.60</td><td>-760</td></tr><tr><td>87.60</td><td>7.60</td><td>0</td><td>0</td><td>0</td></tr><tr><td>95</td><td>15.00</td><td>0</td><td>+7.40</td><td>+740</td></tr></tbody></table></div>
+<p>The stock must move 7.60 either way, about 9.5%, just to break even at expiry. Ask the user: has this stock moved that much on past events? They can check historical prices themselves. The total premium is the market's rough estimate of the move; the long straddle wins only if the real move is larger.</p>
+<h2 id="the-event-problem">The event problem</h2>
+<p>Implied volatility often rises before a scheduled event and falls after it. A straddle bought just before an event and held after it loses the event premium even if the stock moves. The question is never &quot;will it move?&quot; but &quot;will it move more than what I paid for?&quot;</p>
+<p>Have the user estimate, with the platform's analysis tool, the straddle value the day after the event under two cases: the stock unchanged with implied volatility back at its usual level, and the stock moved by the amount the premium implied. The first case often shows a large loss with no price change.</p>
+<h2 id="straddle-or-strangle">Straddle or strangle</h2>
+<div class="table"><table><thead><tr><th></th><th>Straddle</th><th>Strangle</th></tr></thead><tbody><tr><td>Cost</td><td>Higher</td><td>Lower</td></tr><tr><td>Move needed to profit</td><td>Smaller relative to cost</td><td>Larger, because strikes start away from the price</td></tr><tr><td>Max loss zone (long)</td><td>One price, the strike</td><td>A range between the strikes</td></tr></tbody></table></div>
+<p>Neither is better in general. The strangle is cheaper because it needs a bigger move.</p>
+<h2 id="selling-straddles-and-strangles">Selling straddles and strangles</h2>
+<p>Short versions collect two premiums and win if the price stays calm. They carry:</p>
+<ul><li>Unlimited loss if the price rises, and large loss if it falls.</li><li>Negative gamma: losses accelerate as the price moves away. See gamma-explained.</li><li>Rising losses if implied volatility increases, even with no move.</li><li>Assignment risk on whichever leg goes in the money.</li></ul>
+<p>This is uncovered selling. Teach the risk with naked-option-selling-risks and the defined-loss alternative (adding further-out bought options, a structure often called an iron condor or iron butterfly), while being clear that defined-loss versions still lose their full maximum when wrong.</p>
+<h2 id="learner-checks">Learner checks</h2>
+<ol><li>What are the two breakevens in price and as a percent move?</li><li>What does the position lose if the stock does not move and implied volatility falls back after an event?</li><li>For a short version: what is the loss after a 20% move, and does it fit the user's own limit?</li></ol>
+<h2 id="boundaries">Boundaries</h2>
+<p>The agent teaches and calculates. It does not suggest trading any event, picks no strikes and places no orders. Long straddles and strangles can lose the whole premium, and short ones can lose many times the premium received. The user should check broker approval rules and talk with a licensed professional before trading.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill straddle-strangle-learning</code></pre><p>Or copy the <code>skills/straddle-strangle-learning</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#gather">Gather</a></li><li><a href="#the-shapes">The shapes</a></li><li><a href="#worked-example-long-straddle-before-an-event">Worked example: long straddle before an event</a></li><li><a href="#the-event-problem">The event problem</a></li><li><a href="#straddle-or-strangle">Straddle or strangle</a></li><li><a href="#selling-straddles-and-strangles">Selling straddles and strangles</a></li><li><a href="#learner-checks">Learner checks</a></li><li><a href="#boundaries">Boundaries</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../cash-secured-put-learning/">Cash-Secured Put Learning</a></li><li><a href="../covered-call-learning/">Covered Call Learning</a></li><li><a href="../delta-explained/">Delta Explained</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../gamma-explained/">Gamma Explained</a></li><li><a href="../naked-option-selling-risks/">Naked Option Selling Risks</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../option-premium-breakdown/">Option Premium Breakdown</a></li><li><a href="../options-chain-reading/">Options Chain Reading</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../options-trade-risk-review/">Options Trade Risk Review</a></li><li><a href="../payoff-diagram-builder/">Payoff Diagram Builder</a></li><li><a href="../theta-time-decay/">Theta and Time Decay</a></li><li><a href="../vega-implied-volatility/">Vega and Implied Volatility</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

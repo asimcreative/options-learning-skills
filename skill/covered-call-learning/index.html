@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Covered Call Learning: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Teaches the covered call from the ground up: owning shares and selling a call against them, what the premium buys and what it costs, the capped upside, the...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/covered-call-learning/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Covered Call Learning: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Teaches the covered call from the ground up: owning shares and selling a call against them, what the premium buys and what it costs, the capped upside, the full downside that remains, assignment,...">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/covered-call-learning/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Covered Call Learning","name":"Covered Call Learning","description":"Teaches the covered call from the ground up: owning shares and selling a call against them, what the premium buys and what it costs, the capped upside, the full downside that remains, assignment, dividends and how to compare strikes with a written table. Use when someone asks \"how do covered calls work\", \"is selling calls on my shares safe\", \"covered call income\", \"what happens if my covered call gets assigned\", \"covered call vs just holding\", or wants to study writing calls on stock they own.","url":"https://asimcreative.github.io/options-learning-skills/skill/covered-call-learning/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"covered call learning, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/covered-call-learning/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Covered Call Learning","item":"https://asimcreative.github.io/options-learning-skills/skill/covered-call-learning/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Covered Call Learning</nav>
+<h1>Covered Call Learning</h1>
+<p>Teaches the covered call from the ground up: owning shares and selling a call against them, what the premium buys and what it costs, the capped upside, the full downside that remains, assignment, dividends and how to compare strikes with a written table. Use when someone asks &quot;how do covered calls work&quot;, &quot;is selling calls on my shares safe&quot;, &quot;covered call income&quot;, &quot;what happens if my covered call gets assigned&quot;, &quot;covered call vs just holding&quot;, or wants to study writing calls on stock they own.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/covered-call-learning/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>A covered call is owning the underlying shares and selling a call option on them. The seller gets paid a premium now and in return agrees to sell the shares at the strike if assigned. It is often described as an &quot;income&quot; strategy. That word hides the trade: the seller gives up gains above the strike and keeps nearly all the losses below. This skill makes the trade visible with numbers before the user thinks about doing it.</p>
+<h2 id="questions-to-ask-first">Questions to ask first</h2>
+<ul><li>Does the user already own the shares, and how many? A covered call needs the full share count the contract covers (often 100 per contract, but check the multiplier).</li><li>What did they pay for the shares, and would they be content to sell at the strike? If the honest answer is &quot;no, I never want to sell these&quot;, a covered call conflicts with that goal.</li><li>Where are they, and what account type? Assignment can trigger a taxable sale, and tax treatment of option premiums differs by country and account. Tell them to check with a tax professional or the official tax authority guidance.</li><li>Are there dividends expected before expiry? This changes assignment risk.</li></ul>
+<h2 id="the-position-at-expiry">The position at expiry</h2>
+<p>Hypothetical: owns 100 shares bought at 50. Sells one 55 call for 1.50, 45 days out.</p>
+<pre><code class="language-text">breakeven     = 50 - 1.50 = 48.50
+max gain      = (55 - 50) + 1.50 = 6.50 per share = 650
+max loss      = 48.50 per share if the shares go to zero = 4,850</code></pre>
+<div class="table"><table><thead><tr><th>Price at expiry</th><th>Shares only</th><th>Covered call</th></tr></thead><tbody><tr><td>30</td><td>-2,000</td><td>-1,850</td></tr><tr><td>45</td><td>-500</td><td>-350</td></tr><tr><td>50</td><td>0</td><td>+150</td></tr><tr><td>55</td><td>+500</td><td>+650</td></tr><tr><td>65</td><td>+1,500</td><td>+650</td></tr><tr><td>80</td><td>+3,000</td><td>+650</td></tr></tbody></table></div>
+<p>What the table shows:</p>
+<ul><li>Below the strike, the covered call does a little better than shares alone, by the premium.</li><li>Above the strike, gains stop. At 80 the user keeps 650 instead of 3,000.</li><li>The downside is almost the same as holding shares. The premium is a small cushion, not protection.</li></ul>
+<p>Build the user's own table with payoff-diagram-builder using a stock leg and a short call leg.</p>
+<h2 id="choosing-a-strike-the-trade-off">Choosing a strike: the trade-off</h2>
+<p>Compare at least three strikes for one expiry. For each, write down premium, maximum gain, breakeven and the price at which the shares would be called away. Higher strikes pay less but leave more room to rise. Lower strikes pay more but cap gains sooner and make assignment more likely. A strike below the purchase price can lock in a loss on the shares if assigned; point this out every time.</p>
+<h2 id="assignment">Assignment</h2>
+<ul><li>The call buyer can exercise American-style calls before expiry. Early assignment is most likely when the call is in the money and its time value is small, and especially just before an ex-dividend date, when the dividend is larger than the call's remaining time value.</li><li>If assigned, the shares are sold at the strike. The seller keeps the premium. Any dividend paid after the shares leave goes to the new owner.</li><li>At expiry, a call that finishes in the money is commonly exercised by the clearing and broker process. Ask the user to read their broker's rules.</li></ul>
+<p>See assignment-and-exercise for the full mechanics.</p>
+<h2 id="managing-before-expiry">Managing before expiry</h2>
+<p>Explain the choices the user will face, without choosing for them:</p>
+<ul><li><strong>Let it expire</strong> if out of the money at expiry. The premium is kept and the shares remain.</li><li><strong>Buy the call back</strong> to close it, at a profit or a loss. Buying back after the shares rose sharply often costs more than the premium received.</li><li><strong>Roll</strong>: buy back the current call and sell another with a later expiry or different strike. A roll is two trades and should be judged as a new decision, not as &quot;fixing&quot; the old one.</li></ul>
+<h2 id="traps-worth-naming">Traps worth naming</h2>
+<ul><li>Calling the premium &quot;free money&quot;. It is payment for giving away upside.</li><li>Selling calls on shares the user would be upset to lose, then buying back at a loss again and again after rallies.</li><li>Holding a falling stock because &quot;the calls are paying me&quot;. The premium rarely covers a large drop.</li><li>Forgetting that selling a call on shares held in a margin account may involve other rules. Check with the broker.</li><li>Selling more calls than the shares cover. The extra calls are uncovered, with unlimited loss. See naked-option-selling-risks.</li></ul>
+<h2 id="check-the-learner-understands">Check the learner understands</h2>
+<ol><li>At what price do gains stop, and what is the maximum gain in money?</li><li>What is the loss if the shares fall by half?</li><li>What happens to the shares, the premium and future dividends if assigned early?</li></ol>
+<h2 id="boundaries">Boundaries</h2>
+<p>The agent teaches and builds tables. It does not recommend selling calls on any holding and does not place trades. A covered call keeps most of the risk of owning the shares. Tax and account rules vary; the user should confirm with a licensed financial or tax professional before acting.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill covered-call-learning</code></pre><p>Or copy the <code>skills/covered-call-learning</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#questions-to-ask-first">Questions to ask first</a></li><li><a href="#the-position-at-expiry">The position at expiry</a></li><li><a href="#choosing-a-strike-the-trade-off">Choosing a strike: the trade-off</a></li><li><a href="#assignment">Assignment</a></li><li><a href="#managing-before-expiry">Managing before expiry</a></li><li><a href="#traps-worth-naming">Traps worth naming</a></li><li><a href="#check-the-learner-understands">Check the learner understands</a></li><li><a href="#boundaries">Boundaries</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../cash-secured-put-learning/">Cash-Secured Put Learning</a></li><li><a href="../delta-explained/">Delta Explained</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../gamma-explained/">Gamma Explained</a></li><li><a href="../naked-option-selling-risks/">Naked Option Selling Risks</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../option-premium-breakdown/">Option Premium Breakdown</a></li><li><a href="../options-chain-reading/">Options Chain Reading</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../options-trade-risk-review/">Options Trade Risk Review</a></li><li><a href="../payoff-diagram-builder/">Payoff Diagram Builder</a></li><li><a href="../straddle-strangle-learning/">Straddle and Strangle Learning</a></li><li><a href="../theta-time-decay/">Theta and Time Decay</a></li><li><a href="../vega-implied-volatility/">Vega and Implied Volatility</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

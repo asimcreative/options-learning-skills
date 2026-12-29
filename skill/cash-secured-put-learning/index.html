@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cash-Secured Put Learning: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Teaches selling a put with the full purchase cash set aside: the obligation to buy shares at the strike, breakeven, the real worst case, assignment,...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/cash-secured-put-learning/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Cash-Secured Put Learning: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Teaches selling a put with the full purchase cash set aside: the obligation to buy shares at the strike, breakeven, the real worst case, assignment, comparing it with a limit order to buy, and the...">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/cash-secured-put-learning/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Cash-Secured Put Learning","name":"Cash-Secured Put Learning","description":"Teaches selling a put with the full purchase cash set aside: the obligation to buy shares at the strike, breakeven, the real worst case, assignment, comparing it with a limit order to buy, and the trap of selling puts on shares you would not want to own. Use when someone asks \"what is a cash secured put\", \"selling puts to buy stock cheaper\", \"how much can I lose selling a put\", \"what happens when my put is assigned\", \"wheel strategy\", or wants to study put selling before trying it.","url":"https://asimcreative.github.io/options-learning-skills/skill/cash-secured-put-learning/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"cash secured put learning, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/cash-secured-put-learning/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Cash-Secured Put Learning","item":"https://asimcreative.github.io/options-learning-skills/skill/cash-secured-put-learning/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Cash-Secured Put Learning</nav>
+<h1>Cash-Secured Put Learning</h1>
+<p>Teaches selling a put with the full purchase cash set aside: the obligation to buy shares at the strike, breakeven, the real worst case, assignment, comparing it with a limit order to buy, and the trap of selling puts on shares you would not want to own. Use when someone asks &quot;what is a cash secured put&quot;, &quot;selling puts to buy stock cheaper&quot;, &quot;how much can I lose selling a put&quot;, &quot;what happens when my put is assigned&quot;, &quot;wheel strategy&quot;, or wants to study put selling before trying it.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/cash-secured-put-learning/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>Selling a put means accepting an obligation to buy the underlying at the strike if assigned. A cash-secured put is the version where the full amount needed to buy the shares is held in the account for the whole time. The premium is small compared with what is at stake. This skill teaches the obligation first, the income second.</p>
+<h2 id="find-out-first">Find out first</h2>
+<ul><li>The underlying, its price, and the strike and expiry the user is studying.</li><li>Whether they would be glad to own the shares at the strike, for a long time, even if the price keeps falling after assignment. If not, this is the wrong lesson to act on.</li><li>How much cash is set aside. Cash secured means strike x multiplier x contracts held free. Ask the user to confirm with their broker how the account holds that cash; some accounts let it be used as margin, which is a different and riskier position.</li><li>Country and account type. Rules on which accounts may sell puts, and how premiums and assigned shares are taxed, differ. Send them to the broker and to official tax guidance.</li></ul>
+<h2 id="the-obligation-in-money">The obligation, in money</h2>
+<p>Hypothetical: stock at 52. Sell one 50 put for 1.20, 30 days out, multiplier 100.</p>
+<pre><code class="language-text">cash to set aside  = 50 x 100 = 5,000
+premium received   = 1.20 x 100 = 120
+effective buy cost = 50 - 1.20 = 48.80 per share if assigned
+max gain           = 120 (the premium), if the stock stays at or above 50
+max loss           = 48.80 x 100 = 4,880 if the stock goes to zero</code></pre>
+<div class="table"><table><thead><tr><th>Price at expiry</th><th>Result</th></tr></thead><tbody><tr><td>60</td><td>+120 (put expires, no shares)</td></tr><tr><td>52</td><td>+120</td></tr><tr><td>50</td><td>+120</td></tr><tr><td>48.80</td><td>0 (breakeven)</td></tr><tr><td>45</td><td>-380 (bought at 50, worth 45, minus premium)</td></tr><tr><td>30</td><td>-1,880</td></tr></tbody></table></div>
+<p>Point out the shape: gains are capped at a small amount; losses grow all the way down. Compare: holding 100 shares from 52 to 30 loses 2,200. The put seller loses 1,880. The put is not a hedge; it is a slightly cushioned bet that the stock will not fall much.</p>
+<h2 id="compared-with-a-limit-order">Compared with a limit order</h2>
+<p>A learner often frames this as &quot;getting paid to wait to buy cheaper&quot;. Lay out the differences fairly:</p>
+<ul><li><strong>Limit buy at 50:</strong> costs nothing to place, can be cancelled any time, fills if price touches 50 and the order is reached. If the stock jumps to 70, the user simply does not buy.</li><li><strong>Short 50 put:</strong> pays 120, but the obligation runs to expiry or until bought back. If the stock rallies to 70, the user keeps 120 and misses the rest. If the stock gaps from 52 to 35 overnight, the put seller is assigned at 50, while the limit order would have filled near 35 if the open was below 50.</li></ul>
+<p>Neither is better in general. The user should see that the put trades upside and flexibility for the premium.</p>
+<h2 id="assignment-and-what-follows">Assignment and what follows</h2>
+<ul><li>American-style puts can be assigned early, most often when deep in the money with little time value left.</li><li>After assignment, the user owns shares at the strike and the cash is used. They now carry the full risk of the shares.</li><li>Some traders then sell calls on the assigned shares, a cycle often called &quot;the wheel&quot;. Teach that each step is a separate decision; the cycle does not make losses on the shares disappear. See covered-call-learning.</li></ul>
+<p>Mechanics are in assignment-and-exercise.</p>
+<h2 id="choosing-strikes-and-expiries">Choosing strikes and expiries</h2>
+<p>Have the user compare three strikes on one expiry:</p>
+<pre><code class="language-text">strike | premium | cash needed | effective buy cost | premium as % of cash | delta</code></pre>
+<p>Lower strikes pay less and are less likely to be assigned. Higher strikes pay more and are more likely to be assigned. Premium as a percentage of cash looks attractive when annualised, but annualising assumes the user can repeat it without a big loss, which is the risk being priced. Do not present annualised figures as expected returns.</p>
+<h2 id="traps">Traps</h2>
+<ul><li>Selling puts on a stock only because the premium is high. High premiums mean the market expects big moves.</li><li>Selling puts sized to the account's buying power rather than to cash on hand. That is no longer cash secured.</li><li>Rolling down and out repeatedly to avoid assignment while losses grow.</li><li>Ignoring events: earnings, legal rulings or index changes before expiry.</li></ul>
+<h2 id="learner-checks">Learner checks</h2>
+<ol><li>How much cash would be used if assigned, and what is the share price at breakeven?</li><li>What is the loss if the stock falls 40% by expiry?</li><li>Why might a limit order be a better fit for someone who only wants to buy if the price dips?</li></ol>
+<h2 id="boundaries">Boundaries</h2>
+<p>The agent teaches and calculates. It does not pick stocks, strikes or sizes and does not place or roll trades. Selling puts can lose most of the cash set aside. Account permissions, margin rules and tax treatment vary, so the user should check with the broker and a licensed professional before trading.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill cash-secured-put-learning</code></pre><p>Or copy the <code>skills/cash-secured-put-learning</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#find-out-first">Find out first</a></li><li><a href="#the-obligation-in-money">The obligation, in money</a></li><li><a href="#compared-with-a-limit-order">Compared with a limit order</a></li><li><a href="#assignment-and-what-follows">Assignment and what follows</a></li><li><a href="#choosing-strikes-and-expiries">Choosing strikes and expiries</a></li><li><a href="#traps">Traps</a></li><li><a href="#learner-checks">Learner checks</a></li><li><a href="#boundaries">Boundaries</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../covered-call-learning/">Covered Call Learning</a></li><li><a href="../delta-explained/">Delta Explained</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../gamma-explained/">Gamma Explained</a></li><li><a href="../naked-option-selling-risks/">Naked Option Selling Risks</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../option-premium-breakdown/">Option Premium Breakdown</a></li><li><a href="../options-chain-reading/">Options Chain Reading</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../options-trade-risk-review/">Options Trade Risk Review</a></li><li><a href="../payoff-diagram-builder/">Payoff Diagram Builder</a></li><li><a href="../straddle-strangle-learning/">Straddle and Strangle Learning</a></li><li><a href="../theta-time-decay/">Theta and Time Decay</a></li><li><a href="../vega-implied-volatility/">Vega and Implied Volatility</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delta Explained: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Teaches delta in plain words: how much an option's price moves for a small move in the underlying, why calls and puts have opposite signs, how to turn it...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/delta-explained/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Delta Explained: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Teaches delta in plain words: how much an option's price moves for a small move in the underlying, why calls and puts have opposite signs, how to turn it into a share-equivalent position size, and...">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/delta-explained/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Delta Explained","name":"Delta Explained","description":"Teaches delta in plain words: how much an option's price moves for a small move in the underlying, why calls and puts have opposite signs, how to turn it into a share-equivalent position size, and why delta is only a rough stand-in for the chance of finishing in the money. Use when someone asks \"what is delta\", \"what does a delta of 0.30 mean\", \"how many shares is my option position like\", \"position delta\", \"delta neutral\", or is confused by the delta column on a chain.","url":"https://asimcreative.github.io/options-learning-skills/skill/delta-explained/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"delta explained, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/delta-explained/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Delta Explained","item":"https://asimcreative.github.io/options-learning-skills/skill/delta-explained/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Delta Explained</nav>
+<h1>Delta Explained</h1>
+<p>Teaches delta in plain words: how much an option's price moves for a small move in the underlying, why calls and puts have opposite signs, how to turn it into a share-equivalent position size, and why delta is only a rough stand-in for the chance of finishing in the money. Use when someone asks &quot;what is delta&quot;, &quot;what does a delta of 0.30 mean&quot;, &quot;how many shares is my option position like&quot;, &quot;position delta&quot;, &quot;delta neutral&quot;, or is confused by the delta column on a chain.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/delta-explained/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>Delta answers one question: if the underlying moves up by one unit, roughly how much does this option's price change? It is the first Greek to learn because it turns a confusing option position into something a stock trader already understands, a number of shares. This skill teaches the idea, the arithmetic and the places where delta misleads.</p>
+<h2 id="ask-first">Ask first</h2>
+<ul><li>Which option, with its quoted delta from the user's platform. Platforms compute Greeks with their own models and inputs, so two screens can show slightly different deltas for the same contract.</li><li>How the platform displays it: as a decimal (0.45) or scaled per contract (45). Check the platform's help page.</li><li>Whether the user holds one leg or several. Position delta is where delta becomes useful.</li></ul>
+<h2 id="the-core-idea">The core idea</h2>
+<ul><li>A call's delta runs from 0 to +1. Deep in the money it approaches +1; far out of the money it approaches 0; near the money it is around +0.5.</li><li>A put's delta runs from 0 to -1. The sign is negative because a put gains when the underlying falls.</li><li>Shares have a delta of +1 each. Short shares, -1 each.</li><li>Selling an option flips the sign. A short call has negative delta; a short put has positive delta.</li></ul>
+<p>Hypothetical: a call with delta 0.40, underlying at 50. If the underlying rises to 51 quickly, the call's price rises by about 0.40. If it falls to 49, the call falls by about 0.40. &quot;Quickly&quot; matters, because time decay and volatility changes also act on the price.</p>
+<h2 id="share-equivalent-exposure">Share-equivalent exposure</h2>
+<p>This is the most practical use of delta.</p>
+<pre><code class="language-text">position delta (in shares) = delta x multiplier x contracts x (+1 long, -1 short)</code></pre>
+<p>Hypothetical position, multiplier 100:</p>
+<div class="table"><table><thead><tr><th>Leg</th><th>Delta</th><th>Contracts</th><th>Side</th><th>Share equivalent</th></tr></thead><tbody><tr><td>Call</td><td>0.60</td><td>3</td><td>long</td><td>+180</td></tr><tr><td>Put</td><td>-0.25</td><td>2</td><td>long</td><td>-50</td></tr><tr><td>Call</td><td>0.30</td><td>3</td><td>short</td><td>-90</td></tr><tr><td>Total</td><td></td><td></td><td></td><td>+40</td></tr></tbody></table></div>
+<p>The whole position currently behaves roughly like owning 40 shares. If the underlying rises by 1, the position gains about 40 in money, for now. Ask the user to do this table for their own position. It often reveals that three &quot;small&quot; options add up to more exposure than they thought, or that two legs cancel out.</p>
+<h2 id="delta-and-probability">Delta and probability</h2>
+<p>Many traders use delta as a quick estimate of the chance an option ends in the money: a 0.30 delta call is read as &quot;about a 30% chance&quot;. Teach it as a rough rule of thumb with clear limits:</p>
+<ul><li>It comes from a pricing model, and the model's chance figure is not identical to delta.</li><li>The model uses implied volatility, which is the market's price for movement, not a forecast that will come true.</li><li>&quot;In the money at expiry&quot; is not the same as &quot;profitable&quot;. A call can finish slightly in the money and still lose money because of the premium paid.</li><li>Real price moves include jumps that models smooth over.</li></ul>
+<p>So a statement like &quot;this short put has a 0.15 delta, so I win 85% of the time&quot; needs correcting. The chance of a loss is not the same as the size of the loss, and one large loss can wipe out many small wins.</p>
+<h2 id="delta-changes">Delta changes</h2>
+<p>Delta is not fixed. It moves when:</p>
+<ul><li>The underlying moves. That rate of change is gamma. See gamma-explained.</li><li>Time passes. Out-of-the-money deltas tend to shrink toward 0 and in-the-money deltas grow toward 1 as expiry nears.</li><li>Implied volatility changes. Higher volatility pulls deltas toward the middle; lower volatility pushes them toward 0 or 1.</li></ul>
+<p>So a position that is &quot;delta neutral&quot; now will not stay neutral. Neutral means no first-order exposure to a small move at this moment, not &quot;no risk&quot;.</p>
+<h2 id="exercise-for-the-learner">Exercise for the learner</h2>
+<p>Give the user three hypothetical contracts and ask them to predict, then check against a chain:</p>
+<ol><li>Which has the delta closest to 1: a deep in-the-money call, an at-the-money call or a far out-of-the-money call?</li><li>What is the share equivalent of short 2 puts with a delta of -0.35 and a multiplier of 100? (Answer: +70.)</li><li>If the underlying jumps by 5, why will a delta-only estimate be off? (Answer: delta itself changes during the move.)</li></ol>
+<h2 id="traps">Traps</h2>
+<ul><li>Reading the per-contract display as a per-share number, or the reverse.</li><li>Adding deltas across different underlyings as if they were one. A 100-delta position in a calm fund and a 100-delta position in a volatile stock carry different risk.</li><li>Using delta for large moves. It is a local measure.</li><li>Assuming hedging with delta removes risk. Gaps, gamma and volatility changes remain.</li></ul>
+<h2 id="boundaries">Boundaries</h2>
+<p>The agent explains and calculates. It does not suggest a delta to trade or a hedge to place, and never places orders. Real positions carry real risk of loss; the user should confirm decisions with a licensed professional.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill delta-explained</code></pre><p>Or copy the <code>skills/delta-explained</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#ask-first">Ask first</a></li><li><a href="#the-core-idea">The core idea</a></li><li><a href="#share-equivalent-exposure">Share-equivalent exposure</a></li><li><a href="#delta-and-probability">Delta and probability</a></li><li><a href="#delta-changes">Delta changes</a></li><li><a href="#exercise-for-the-learner">Exercise for the learner</a></li><li><a href="#traps">Traps</a></li><li><a href="#boundaries">Boundaries</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../cash-secured-put-learning/">Cash-Secured Put Learning</a></li><li><a href="../covered-call-learning/">Covered Call Learning</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../gamma-explained/">Gamma Explained</a></li><li><a href="../naked-option-selling-risks/">Naked Option Selling Risks</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../option-premium-breakdown/">Option Premium Breakdown</a></li><li><a href="../options-chain-reading/">Options Chain Reading</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../options-trade-risk-review/">Options Trade Risk Review</a></li><li><a href="../payoff-diagram-builder/">Payoff Diagram Builder</a></li><li><a href="../straddle-strangle-learning/">Straddle and Strangle Learning</a></li><li><a href="../theta-time-decay/">Theta and Time Decay</a></li><li><a href="../vega-implied-volatility/">Vega and Implied Volatility</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

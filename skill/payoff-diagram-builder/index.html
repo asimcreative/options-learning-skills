@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payoff Diagram Builder: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Builds an at-expiry profit and loss table and a simple payoff diagram for single options, stock plus options, and multi-leg positions, and reads off maximum...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/payoff-diagram-builder/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Payoff Diagram Builder: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Builds an at-expiry profit and loss table and a simple payoff diagram for single options, stock plus options, and multi-leg positions, and reads off maximum gain, maximum loss and breakeven prices....">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/payoff-diagram-builder/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Payoff Diagram Builder","name":"Payoff Diagram Builder","description":"Builds an at-expiry profit and loss table and a simple payoff diagram for single options, stock plus options, and multi-leg positions, and reads off maximum gain, maximum loss and breakeven prices. Use when someone asks \"draw the payoff diagram\", \"what is my max loss on this option\", \"where is breakeven\", \"show profit at different prices\", \"payoff of a spread\", or wants to see what a position pays before trading it.","url":"https://asimcreative.github.io/options-learning-skills/skill/payoff-diagram-builder/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"payoff diagram builder, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/payoff-diagram-builder/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Payoff Diagram Builder","item":"https://asimcreative.github.io/options-learning-skills/skill/payoff-diagram-builder/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Payoff Diagram Builder</nav>
+<h1>Payoff Diagram Builder</h1>
+<p>Builds an at-expiry profit and loss table and a simple payoff diagram for single options, stock plus options, and multi-leg positions, and reads off maximum gain, maximum loss and breakeven prices. Use when someone asks &quot;draw the payoff diagram&quot;, &quot;what is my max loss on this option&quot;, &quot;where is breakeven&quot;, &quot;show profit at different prices&quot;, &quot;payoff of a spread&quot;, or wants to see what a position pays before trading it.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/payoff-diagram-builder/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>A payoff diagram shows profit or loss at expiry across a range of underlying prices. It is the single best tool for seeing what a position really is, because it ignores opinions and shows only arithmetic. This skill builds the table by hand or with the included script, then reads the three numbers that matter: worst case, best case and breakeven.</p>
+<h2 id="collect-each-leg">Collect each leg</h2>
+<p>For every part of the position, ask for:</p>
+<ul><li>Type: call, put or the underlying itself.</li><li>Side: long (bought) or short (sold).</li><li>Strike, for options.</li><li>Premium paid or received per unit, or the entry price for the underlying.</li><li>Number of contracts and the multiplier. Read the multiplier from the contract details; do not assume.</li><li>Expiry. All legs must share one expiry for a simple expiry diagram. Positions with different expiries (calendars, diagonals) cannot be drawn this way, because the longer leg still has time value when the shorter one expires. Say so and treat those separately.</li></ul>
+<h2 id="the-per-unit-rules">The per-unit rules</h2>
+<pre><code class="language-text">long call   = max(0, S - K) - premium
+short call  = premium - max(0, S - K)
+long put    = max(0, K - S) - premium
+short put   = premium - max(0, K - S)
+long stock  = S - entry
+short stock = entry - S</code></pre>
+<p>S is the underlying price at expiry and K the strike. Multiply each by contracts and multiplier, then add the legs.</p>
+<h2 id="build-the-table">Build the table</h2>
+<ol><li>Pick a price range wide enough to show what happens far below the lowest strike and far above the highest. A good start is roughly 30% either side, then widen if the ends are still changing slope.</li><li>Always include every strike and every breakeven as rows. That is where the shape bends.</li><li>Always include a price of zero. For short puts and long stock this row shows the real worst case.</li><li>Compute each leg and the total for every row.</li></ol>
+<p>The script <a href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/payoff-diagram-builder/payoff.mjs">payoff.mjs</a> does this. Save the legs as JSON and run <code>node payoff.mjs legs.json</code> or pass a low, high and step. It also prints the value at zero and warns when losses keep growing as price rises.</p>
+<h2 id="worked-example-a-long-call">Worked example: a long call</h2>
+<p>Hypothetical: buy one 100 call for 3.00, multiplier 100.</p>
+<div class="table"><table><thead><tr><th>Price at expiry</th><th>Per unit</th><th>Per contract</th></tr></thead><tbody><tr><td>80</td><td>-3.00</td><td>-300</td></tr><tr><td>100</td><td>-3.00</td><td>-300</td></tr><tr><td>103</td><td>0.00</td><td>0</td></tr><tr><td>110</td><td>7.00</td><td>700</td></tr><tr><td>120</td><td>17.00</td><td>1,700</td></tr></tbody></table></div>
+<p>Read-off: maximum loss 300 (the premium) at any price at or below 100. Breakeven 103 (strike plus premium). Gains keep growing above 103, with no cap.</p>
+<h2 id="worked-example-a-bull-call-spread">Worked example: a bull call spread</h2>
+<p>Hypothetical: buy one 100 call for 3.00 and sell one 110 call for 1.00. Net debit 2.00.</p>
+<div class="table"><table><thead><tr><th>Price at expiry</th><th>Long 100 call</th><th>Short 110 call</th><th>Total per unit</th></tr></thead><tbody><tr><td>90</td><td>-3.00</td><td>+1.00</td><td>-2.00</td></tr><tr><td>100</td><td>-3.00</td><td>+1.00</td><td>-2.00</td></tr><tr><td>102</td><td>-1.00</td><td>+1.00</td><td>0.00</td></tr><tr><td>110</td><td>+7.00</td><td>+1.00</td><td>+8.00</td></tr><tr><td>120</td><td>+17.00</td><td>-9.00</td><td>+8.00</td></tr></tbody></table></div>
+<p>Maximum loss 200 per spread, maximum gain 800 (width 10 minus debit 2, times 100), breakeven 102.</p>
+<h2 id="reading-the-shape">Reading the shape</h2>
+<p>Teach the user to name these from any diagram:</p>
+<ul><li><strong>Left end.</strong> What happens if the underlying collapses. Flat means capped; sloping down means losses keep growing until the price reaches zero.</li><li><strong>Right end.</strong> What happens if it soars. A downward slope here means losses with no upper limit. That is the shape of a short call without shares or a long call to cover it, and the agent must point it out every time.</li><li><strong>Kinks.</strong> Each strike is a bend.</li><li><strong>Breakevens.</strong> Where the line crosses zero.</li></ul>
+<h2 id="what-the-diagram-leaves-out">What the diagram leaves out</h2>
+<p>Say these plainly, because a clean diagram can look safer than reality:</p>
+<ul><li>Fees, commissions and the bid-ask spread. Add them to the premium for a truer breakeven.</li><li>Value before expiry. Before expiry the curve is smoother because options still hold time value. A position can show a loss today at a price that is profitable at expiry, and the reverse.</li><li>Early assignment on short American-style legs, which can turn a spread into a stock position before expiry. See assignment-and-exercise.</li><li>Gaps. The underlying can jump past several strikes overnight.</li><li>Margin. A defined-loss shape can still need margin, and an undefined-loss shape can need a lot.</li></ul>
+<h2 id="check-the-result">Check the result</h2>
+<ul><li>Recompute one middle row by hand and compare with the table or script output.</li><li>Maximum loss for a long-only position should equal the total premium paid plus fees.</li><li>For a vertical spread, maximum gain plus maximum loss should equal the strike width times the multiplier.</li><li>Ask the user to state, in money, the worst outcome and the price at which it happens. If they cannot, the diagram has not done its job yet.</li></ul>
+<p>The agent draws and explains. It does not tell the user to enter the position and never sends an order.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill payoff-diagram-builder</code></pre><p>Or copy the <code>skills/payoff-diagram-builder</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#collect-each-leg">Collect each leg</a></li><li><a href="#the-per-unit-rules">The per-unit rules</a></li><li><a href="#build-the-table">Build the table</a></li><li><a href="#worked-example-a-long-call">Worked example: a long call</a></li><li><a href="#worked-example-a-bull-call-spread">Worked example: a bull call spread</a></li><li><a href="#reading-the-shape">Reading the shape</a></li><li><a href="#what-the-diagram-leaves-out">What the diagram leaves out</a></li><li><a href="#check-the-result">Check the result</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../cash-secured-put-learning/">Cash-Secured Put Learning</a></li><li><a href="../covered-call-learning/">Covered Call Learning</a></li><li><a href="../delta-explained/">Delta Explained</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../gamma-explained/">Gamma Explained</a></li><li><a href="../naked-option-selling-risks/">Naked Option Selling Risks</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../option-premium-breakdown/">Option Premium Breakdown</a></li><li><a href="../options-chain-reading/">Options Chain Reading</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../options-trade-risk-review/">Options Trade Risk Review</a></li><li><a href="../straddle-strangle-learning/">Straddle and Strangle Learning</a></li><li><a href="../theta-time-decay/">Theta and Time Decay</a></li><li><a href="../vega-implied-volatility/">Vega and Implied Volatility</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

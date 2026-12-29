@@ -1,0 +1,22 @@
+{
+  "name": "options-learning-skills",
+  "version": "1.0.0",
+  "description": "Learning how options work: payoffs, the Greeks in plain words, assignment and the risks of selling. 19 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/options-learning-skills/",
+  "repository": "https://github.com/asimcreative/options-learning-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "options",
+    "options-trading",
+    "options-education"
+  ]
+}

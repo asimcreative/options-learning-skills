@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gamma Explained: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Explains gamma as the speed at which delta changes, why it peaks for at-the-money options close to expiry, why long options gain from it and short options...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/gamma-explained/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Gamma Explained: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Explains gamma as the speed at which delta changes, why it peaks for at-the-money options close to expiry, why long options gain from it and short options suffer from it, and how to estimate a...">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/gamma-explained/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Gamma Explained","name":"Gamma Explained","description":"Explains gamma as the speed at which delta changes, why it peaks for at-the-money options close to expiry, why long options gain from it and short options suffer from it, and how to estimate a position's exposure after a larger move. Use when someone asks \"what is gamma\", \"why did my delta jump\", \"gamma risk near expiry\", \"why are short options dangerous on expiration week\", \"long gamma vs short gamma\", or sees a fast change in a position's profit and loss they cannot explain with delta alone.","url":"https://asimcreative.github.io/options-learning-skills/skill/gamma-explained/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"gamma explained, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/gamma-explained/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Gamma Explained","item":"https://asimcreative.github.io/options-learning-skills/skill/gamma-explained/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Gamma Explained</nav>
+<h1>Gamma Explained</h1>
+<p>Explains gamma as the speed at which delta changes, why it peaks for at-the-money options close to expiry, why long options gain from it and short options suffer from it, and how to estimate a position's exposure after a larger move. Use when someone asks &quot;what is gamma&quot;, &quot;why did my delta jump&quot;, &quot;gamma risk near expiry&quot;, &quot;why are short options dangerous on expiration week&quot;, &quot;long gamma vs short gamma&quot;, or sees a fast change in a position's profit and loss they cannot explain with delta alone.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/gamma-explained/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>If delta is the speed of an option's price, gamma is how hard the accelerator is pressed. It measures how much delta changes for a one-unit move in the underlying. Gamma is why a position that felt calm on Monday can swing wildly by Thursday. This skill teaches gamma through examples a learner can check on a chain.</p>
+<h2 id="what-to-collect">What to collect</h2>
+<ul><li>The option or position, with delta and gamma from the user's platform, and the date the numbers were taken.</li><li>Days left to expiry and how far the strike is from the current underlying price.</li><li>Whether each leg is long or short.</li></ul>
+<h2 id="plain-meaning">Plain meaning</h2>
+<p>Hypothetical call: delta 0.50, gamma 0.08, underlying at 100.</p>
+<ul><li>Underlying moves to 101: delta becomes about 0.58.</li><li>Underlying moves to 99: delta becomes about 0.42.</li></ul>
+<p>A rough estimate of the option's price change for a move of size m:</p>
+<pre><code class="language-text">change ~ delta x m + 0.5 x gamma x m x m</code></pre>
+<p>For a move of +3: 0.50 x 3 + 0.5 x 0.08 x 9 = 1.50 + 0.36 = 1.86 per unit. Delta alone would say 1.50. The gap between the two is the gamma effect. This is an approximation for teaching; for real moves the platform's full repricing is more accurate, and gamma itself changes along the way.</p>
+<h2 id="long-gamma-short-gamma">Long gamma, short gamma</h2>
+<ul><li><strong>Bought options have positive gamma.</strong> Moves in either direction help the delta move your way: a long call gets more delta as price rises and less as it falls. Large moves tend to help the holder.</li><li><strong>Sold options have negative gamma.</strong> Moves in either direction work against you: as price rises through a short call, the position's negative delta grows, so losses speed up. Large moves tend to hurt the seller.</li></ul>
+<p>Long gamma is paid for with time decay. Short gamma is paid for with the risk of fast losses. This trade-off is the centre of options and is worth stating clearly to the learner: in standard pricing, a position that gains from large moves loses a little each day that passes quietly, and the reverse.</p>
+<h2 id="where-gamma-is-large">Where gamma is large</h2>
+<p>Ask the user to look at the gamma column on a chain and confirm these patterns:</p>
+<ul><li>Gamma is highest for strikes near the current price.</li><li>For near-the-money options, gamma rises as expiry approaches. A week before expiry, a small move can swing delta from low to high.</li><li>Far in or far out of the money, gamma is small: those deltas are already near 0 or near 1 and have little room to change.</li></ul>
+<p>Hypothetical comparison, both at the money:</p>
+<div class="table"><table><thead><tr><th>Days left</th><th>Delta</th><th>Gamma (illustrative)</th></tr></thead><tbody><tr><td>60</td><td>0.52</td><td>0.03</td></tr><tr><td>7</td><td>0.51</td><td>0.12</td></tr></tbody></table></div>
+<p>Same delta, very different behaviour. The 7-day option's exposure can flip from small to large within one ordinary move.</p>
+<h2 id="why-expiry-week-is-risky-for-sellers">Why expiry week is risky for sellers</h2>
+<p>Combine negative gamma with an at-the-money strike close to expiry:</p>
+<ol><li>The position's delta can change sharply during one session.</li><li>Whether the option finishes in or out of the money may be decided by a small last move, sometimes after the closing auction or in after-hours trading where that applies.</li><li>If it finishes just in the money, the seller may be assigned and wake up with a stock position they did not plan for. See assignment-and-exercise and expiration-day-checklist.</li></ol>
+<p>Teach the learner to list short options near the money in the final days and to decide in advance what they will do with each.</p>
+<h2 id="position-gamma">Position gamma</h2>
+<pre><code class="language-text">position gamma (share-delta change per 1 move) = gamma x multiplier x contracts x (+1 long, -1 short)</code></pre>
+<p>Hypothetical: short 4 calls, gamma 0.06, multiplier 100. Position gamma = -24. For every 1 rise in the underlying, the position's share equivalent drops by about 24. After a 5 move, it has changed by about 120 shares worth of exposure. Ask the user to compute this for their positions and compare it with the size they would be comfortable holding in shares.</p>
+<h2 id="learner-checks">Learner checks</h2>
+<ul><li>Can the user say why buying an option and holding through a big move tends to beat the delta estimate?</li><li>Can they point to the expiry and strike with the largest gamma on their chain?</li><li>Can they explain why a short at-the-money option close to expiry is a larger risk than its premium suggests?</li></ul>
+<h2 id="boundaries">Boundaries</h2>
+<p>The agent teaches and calculates estimates. It does not recommend selling or buying gamma and does not manage or change positions. Platform Greeks depend on models and inputs that may differ from reality, especially in fast markets. Options trading can lose money quickly; the user should read their broker's risk disclosure and consult a licensed professional before trading.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill gamma-explained</code></pre><p>Or copy the <code>skills/gamma-explained</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#what-to-collect">What to collect</a></li><li><a href="#plain-meaning">Plain meaning</a></li><li><a href="#long-gamma-short-gamma">Long gamma, short gamma</a></li><li><a href="#where-gamma-is-large">Where gamma is large</a></li><li><a href="#why-expiry-week-is-risky-for-sellers">Why expiry week is risky for sellers</a></li><li><a href="#position-gamma">Position gamma</a></li><li><a href="#learner-checks">Learner checks</a></li><li><a href="#boundaries">Boundaries</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../cash-secured-put-learning/">Cash-Secured Put Learning</a></li><li><a href="../covered-call-learning/">Covered Call Learning</a></li><li><a href="../delta-explained/">Delta Explained</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../naked-option-selling-risks/">Naked Option Selling Risks</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../option-premium-breakdown/">Option Premium Breakdown</a></li><li><a href="../options-chain-reading/">Options Chain Reading</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../options-trade-risk-review/">Options Trade Risk Review</a></li><li><a href="../payoff-diagram-builder/">Payoff Diagram Builder</a></li><li><a href="../straddle-strangle-learning/">Straddle and Strangle Learning</a></li><li><a href="../theta-time-decay/">Theta and Time Decay</a></li><li><a href="../vega-implied-volatility/">Vega and Implied Volatility</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

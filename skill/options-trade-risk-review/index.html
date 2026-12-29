@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Options Trade Risk Review: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Reviews a proposed options position before the user decides on it: confirms the legs, computes maximum loss and gain in money with fees, breakevens,...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/options-trade-risk-review/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Options Trade Risk Review: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Reviews a proposed options position before the user decides on it: confirms the legs, computes maximum loss and gain in money with fees, breakevens, share-equivalent exposure, events before expiry,...">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/options-trade-risk-review/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Options Trade Risk Review","name":"Options Trade Risk Review","description":"Reviews a proposed options position before the user decides on it: confirms the legs, computes maximum loss and gain in money with fees, breakevens, share-equivalent exposure, events before expiry, liquidity, assignment exposure and fit against the user's own risk limit, then reports gaps plainly. Use when someone says \"check my options trade\", \"is this position too risky\", \"what can go wrong with this trade\", \"review my spread before I place it\", \"what is my real risk here\", or pastes an order ticket for a second look.","url":"https://asimcreative.github.io/options-learning-skills/skill/options-trade-risk-review/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"options trade risk review, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/options-trade-risk-review/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Options Trade Risk Review","item":"https://asimcreative.github.io/options-learning-skills/skill/options-trade-risk-review/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Options Trade Risk Review</nav>
+<h1>Options Trade Risk Review</h1>
+<p>Reviews a proposed options position before the user decides on it: confirms the legs, computes maximum loss and gain in money with fees, breakevens, share-equivalent exposure, events before expiry, liquidity, assignment exposure and fit against the user's own risk limit, then reports gaps plainly. Use when someone says &quot;check my options trade&quot;, &quot;is this position too risky&quot;, &quot;what can go wrong with this trade&quot;, &quot;review my spread before I place it&quot;, &quot;what is my real risk here&quot;, or pastes an order ticket for a second look.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/options-trade-risk-review/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>People usually ask for a second look at a trade when they have already half decided to place it. The job here is not to say yes or no. It is to make every risk in the position visible in money, check it against the user's own rules, and flag anything they have missed. The agent reviews. The user decides and places any order.</p>
+<h2 id="ask-for-the-full-position">Ask for the full position</h2>
+<ul><li>Every leg: underlying, call or put, long or short, strike, expiry, contracts, multiplier, and the price they expect to pay or receive. An order ticket screenshot helps.</li><li>Existing positions in the same underlying, which change the combined risk.</li><li>Account size, cash, and the user's own maximum loss per trade if they have one. If they have none, explain why one helps, and let them choose a number. Do not choose it for them.</li><li>The idea in one sentence: what they expect and by when.</li><li>Their broker's fee per contract and exercise or assignment fees.</li></ul>
+<p>If any leg detail is missing or ambiguous, stop and ask. A wrong multiplier or a misread side changes everything.</p>
+<h2 id="the-review-in-order">The review, in order</h2>
+<p><strong>1. Restate the position.</strong> Write it back in plain words: &quot;You would buy one 100 call and sell one 110 call, same expiry, paying a net 2.00 per share, 200 in total plus fees.&quot; Ask the user to confirm. Many errors are caught here.</p>
+<p><strong>2. Expiry payoff.</strong> Compute maximum loss, maximum gain and breakevens in money. Use payoff-diagram-builder. If either side is unlimited, say &quot;unlimited&quot; in plain letters, not a large number.</p>
+<p><strong>3. Fit against the user's rule.</strong> Compare maximum loss, including fees, with their maximum loss per trade and with the account size. If the maximum loss is unlimited, the position cannot fit a fixed money rule; say so.</p>
+<p><strong>4. Exposure now.</strong> Share-equivalent delta, plus a note on gamma, theta and vega direction. See the Greeks skills. State it like: &quot;Right now this behaves like owning about 35 shares, loses about 4 a day if nothing moves, and loses about 9 for each point implied volatility falls.&quot;</p>
+<p><strong>5. Events before expiry.</strong> Earnings, dividends (with ex-dates from an official source), scheduled economic releases, product or legal decisions. Note what each event can do to price and to implied volatility.</p>
+<p><strong>6. Liquidity.</strong> Bid-ask spread for each leg as money per contract and the round-trip cost. Open interest and volume. See options-chain-reading.</p>
+<p><strong>7. Assignment and expiry exposure.</strong> For each short leg: style, chance of early assignment (time value, dividends), and the share and cash change if assigned. For each long leg: what automatic exercise would require. See assignment-and-exercise.</p>
+<p><strong>8. Margin and approval.</strong> Whether the user's account level permits the position and how margin is calculated. Ask them to check with the broker; do not state margin numbers from memory.</p>
+<p><strong>9. Exit plan.</strong> Does the user have a written condition for closing at a loss, closing at a gain, and handling expiry? If not, list that as a gap.</p>
+<h2 id="report-format">Report format</h2>
+<pre><code class="language-text">Position: (plain-words restatement)
+Max loss: ... (including fees)       Max gain: ...       Breakeven: ...
+Vs your rule: within / exceeds / cannot fit (unlimited)
+Exposure now: delta ..., theta ..., vega ...
+Events before expiry: ...
+Liquidity: round-trip spread cost ...
+Assignment / exercise: ...
+Gaps found: (numbered list, most serious first)
+Questions for you: (what only the user can answer)</code></pre>
+<p>Lead with the most serious gap. Do not soften &quot;unlimited loss&quot; or &quot;exceeds your rule&quot; into general caution.</p>
+<h2 id="what-counts-as-a-serious-gap">What counts as a serious gap</h2>
+<ul><li>Any undefined loss the user did not mention.</li><li>Maximum loss above their own rule.</li><li>A short leg that could leave them with shares they cannot afford.</li><li>Holding through a scheduled event without having checked implied volatility.</li><li>A leg with a spread so wide that the round trip eats a large part of the expected gain.</li><li>No exit plan.</li></ul>
+<h2 id="boundaries">Boundaries</h2>
+<p>The agent never tells the user to place, change or cancel the trade, never rates it as &quot;good&quot;, and never submits an order. It does not predict where the price will go. If the user asks &quot;should I do it?&quot;, answer that the decision is theirs, restate the main risks, and suggest discussing it with a licensed professional. All examples here are hypothetical. Options can lose money quickly, and some positions can lose more than the money put in.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill options-trade-risk-review</code></pre><p>Or copy the <code>skills/options-trade-risk-review</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#ask-for-the-full-position">Ask for the full position</a></li><li><a href="#the-review-in-order">The review, in order</a></li><li><a href="#report-format">Report format</a></li><li><a href="#what-counts-as-a-serious-gap">What counts as a serious gap</a></li><li><a href="#boundaries">Boundaries</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../cash-secured-put-learning/">Cash-Secured Put Learning</a></li><li><a href="../covered-call-learning/">Covered Call Learning</a></li><li><a href="../delta-explained/">Delta Explained</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../gamma-explained/">Gamma Explained</a></li><li><a href="../naked-option-selling-risks/">Naked Option Selling Risks</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../option-premium-breakdown/">Option Premium Breakdown</a></li><li><a href="../options-chain-reading/">Options Chain Reading</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../payoff-diagram-builder/">Payoff Diagram Builder</a></li><li><a href="../straddle-strangle-learning/">Straddle and Strangle Learning</a></li><li><a href="../theta-time-decay/">Theta and Time Decay</a></li><li><a href="../vega-implied-volatility/">Vega and Implied Volatility</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "options-learning-skills",
+  "description": "Learning how options work: payoffs, the Greeks in plain words, assignment and the risks of selling. 19 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "options-learning-skills",
+      "source": "./",
+      "description": "Learning how options work: payoffs, the Greeks in plain words, assignment and the risks of selling. 19 skills.",
+      "category": "productivity"
+    }
+  ]
+}

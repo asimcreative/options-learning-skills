@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Option Premium Breakdown: free agent skill | Options Learning Skills</title>
+<meta name="description" content="Splits an option's price into intrinsic value and time value, labels it in, at or out of the money, and explains what pushes the premium up or down...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/options-learning-skills/skill/option-premium-breakdown/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Options Learning Skills">
+<meta property="og:title" content="Option Premium Breakdown: free agent skill | Options Learning Skills">
+<meta property="og:description" content="Splits an option's price into intrinsic value and time value, labels it in, at or out of the money, and explains what pushes the premium up or down (underlying price, time left, implied volatility,...">
+<meta property="og:url" content="https://asimcreative.github.io/options-learning-skills/skill/option-premium-breakdown/">
+<meta property="og:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Options Learning Skills: 19 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/options-learning-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2323395b'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/options-learning-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Option Premium Breakdown","name":"Option Premium Breakdown","description":"Splits an option's price into intrinsic value and time value, labels it in, at or out of the money, and explains what pushes the premium up or down (underlying price, time left, implied volatility, interest rates, dividends). Use when someone asks \"why is this option so expensive\", \"what is intrinsic value\", \"what is extrinsic value\", \"what does out of the money mean\", \"why did my option lose value when the stock went up\", or wants to understand a premium before learning the Greeks.","url":"https://asimcreative.github.io/options-learning-skills/skill/option-premium-breakdown/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"option premium breakdown, options, options-trading, options-education, option-greeks, payoff-diagram","isPartOf":{"@type":"CreativeWork","name":"Options Learning Skills","url":"https://asimcreative.github.io/options-learning-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/options-learning-skills/skill/option-premium-breakdown/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Options Learning Skills","item":"https://asimcreative.github.io/options-learning-skills/"},{"@type":"ListItem","position":2,"name":"Option Premium Breakdown","item":"https://asimcreative.github.io/options-learning-skills/skill/option-premium-breakdown/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Options Learning Skills</a> / Option Premium Breakdown</nav>
+<h1>Option Premium Breakdown</h1>
+<p>Splits an option's price into intrinsic value and time value, labels it in, at or out of the money, and explains what pushes the premium up or down (underlying price, time left, implied volatility, interest rates, dividends). Use when someone asks &quot;why is this option so expensive&quot;, &quot;what is intrinsic value&quot;, &quot;what is extrinsic value&quot;, &quot;what does out of the money mean&quot;, &quot;why did my option lose value when the stock went up&quot;, or wants to understand a premium before learning the Greeks.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/options-learning-skills/blob/main/skills/option-premium-breakdown/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 19 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.</p>
+<div class="layout">
+<article class="skill">
+<p>Every option price has two parts. One part is what the option would be worth if it were exercised this second. The other is what buyers pay for the chance of more. Seeing these two parts on a real quote explains most surprises beginners have, such as a call that loses money on a day the stock rises.</p>
+<h2 id="gather-a-live-example">Gather a live example</h2>
+<p>Ask the user for one real or realistic quote. You need:</p>
+<ul><li>Underlying price right now.</li><li>Call or put, strike, expiry date.</li><li>Bid and ask of the option (use the midpoint for teaching, and say so).</li><li>Days left to expiry.</li><li>Implied volatility shown on the chain, if the platform shows it.</li><li>Any dividend expected before expiry, for stock options.</li></ul>
+<p>If the user has no quote, build a hypothetical one and label every number as made up.</p>
+<h2 id="intrinsic-value">Intrinsic value</h2>
+<p>Intrinsic value is the amount the option is in the money. It cannot be negative.</p>
+<pre><code class="language-text">call intrinsic = max(0, underlying - strike)
+put intrinsic  = max(0, strike - underlying)</code></pre>
+<ul><li><strong>In the money (ITM):</strong> intrinsic value above zero.</li><li><strong>At the money (ATM):</strong> strike at or very near the underlying price.</li><li><strong>Out of the money (OTM):</strong> intrinsic value of zero. The whole premium is time value.</li></ul>
+<h2 id="time-value">Time value</h2>
+<p>Time value, also called extrinsic value, is the rest:</p>
+<pre><code class="language-text">time value = premium - intrinsic value</code></pre>
+<p>It is the price of possibility: the chance the option ends further in the money before it expires. At expiry, time value is zero and the option is worth only its intrinsic value.</p>
+<h2 id="worked-example">Worked example</h2>
+<p>Hypothetical stock at 105. Midpoint prices for the same expiry, 30 days out:</p>
+<div class="table"><table><thead><tr><th>Option</th><th>Premium</th><th>Intrinsic</th><th>Time value</th><th>Label</th></tr></thead><tbody><tr><td>95 call</td><td>11.20</td><td>10.00</td><td>1.20</td><td>ITM</td></tr><tr><td>105 call</td><td>3.60</td><td>0.00 (at the strike)</td><td>3.60</td><td>ATM</td></tr><tr><td>115 call</td><td>0.70</td><td>0.00</td><td>0.70</td><td>OTM</td></tr><tr><td>115 put</td><td>10.40</td><td>10.00</td><td>0.40</td><td>ITM</td></tr></tbody></table></div>
+<p>Points to draw out with the user:</p>
+<ul><li>Time value is largest near the money. Deep ITM and far OTM options carry less, because the outcome is less in doubt.</li><li>The OTM call is cheap in money but is entirely time value. If the stock stays at 105 until expiry, the holder loses all of it.</li><li>The 95 call buyer pays 1.20 per share for the chance of more, on top of the 10.00 that is already &quot;real&quot;.</li></ul>
+<h2 id="what-moves-the-premium">What moves the premium</h2>
+<p>Explain each driver with direction, not formulas. The Greeks skills give the size of each effect.</p>
+<ul><li><strong>Underlying price.</strong> Calls gain as it rises, puts gain as it falls. See delta-explained.</li><li><strong>Time left.</strong> Less time, less time value, all else equal. The loss speeds up near expiry for near-the-money options. See theta-time-decay.</li><li><strong>Implied volatility.</strong> Higher expected movement makes both calls and puts dearer. A drop in implied volatility, common right after an expected event such as an earnings report, can shrink a premium even when the underlying moves the way the holder wanted. See vega-implied-volatility.</li><li><strong>Interest rates.</strong> Higher rates tend to raise call values a little and lower put values a little. For short-dated options the effect is usually small; it grows with longer expiries. This sensitivity is called rho.</li><li><strong>Dividends.</strong> An expected dividend before expiry tends to lower call values and raise put values, because the share price is expected to drop by about the dividend on the ex-date.</li></ul>
+<h2 id="the-case-that-confuses-people">The case that confuses people</h2>
+<p>&quot;The stock went up and my call went down.&quot; Walk through the likely reasons in order:</p>
+<ol><li>The rise was small and a few days passed, so time decay outweighed the gain.</li><li>Implied volatility fell, often after news came out.</li><li>The user is looking at the last trade, which may be stale, not the current bid and ask.</li><li>The spread is wide, so selling now means selling at the bid, well below the midpoint.</li></ol>
+<p>Ask the user for the quote at purchase and now, including implied volatility, and show which effect was biggest.</p>
+<h2 id="calls-and-puts-at-the-same-strike">Calls and puts at the same strike</h2>
+<p>For European-style options with no dividends, put-call parity links a call and put with the same strike and expiry: call minus put equals the underlying price minus the present value of the strike. Use it only to show that calls and puts are tied together and that one cannot be &quot;cheap&quot; while the other is &quot;fair&quot; without a reason. American style, dividends, borrowing costs and wide spreads make the real relationship looser, so do not use parity to claim a free trade exists.</p>
+<h2 id="checks-before-finishing">Checks before finishing</h2>
+<ul><li>Intrinsic plus time value equals the premium used.</li><li>Time value is never negative in the teaching example. If a real quote shows a premium below intrinsic value, explain that it is usually a stale or wide quote, or a deep ITM option with dividend or carry effects, not free money.</li><li>The user can label their own option ITM, ATM or OTM and say how much of its price would vanish if the underlying did not move by expiry.</li></ul>
+<p>This skill explains prices. It does not say whether an option is a good buy. Trading decisions belong to the user, ideally after talking with a licensed professional.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/options-learning-skills --skill option-premium-breakdown</code></pre><p>Or copy the <code>skills/option-premium-breakdown</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#gather-a-live-example">Gather a live example</a></li><li><a href="#intrinsic-value">Intrinsic value</a></li><li><a href="#time-value">Time value</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#what-moves-the-premium">What moves the premium</a></li><li><a href="#the-case-that-confuses-people">The case that confuses people</a></li><li><a href="#calls-and-puts-at-the-same-strike">Calls and puts at the same strike</a></li><li><a href="#checks-before-finishing">Checks before finishing</a></li></ul></div>
+<div class="box"><h2>More Options Learning Skills</h2><ul><li><a href="../assignment-and-exercise/">Assignment and Exercise</a></li><li><a href="../buying-calls-and-puts/">Buying Calls and Puts</a></li><li><a href="../cash-secured-put-learning/">Cash-Secured Put Learning</a></li><li><a href="../covered-call-learning/">Covered Call Learning</a></li><li><a href="../delta-explained/">Delta Explained</a></li><li><a href="../expiration-day-checklist/">Expiration Day Checklist</a></li><li><a href="../gamma-explained/">Gamma Explained</a></li><li><a href="../naked-option-selling-risks/">Naked Option Selling Risks</a></li><li><a href="../option-contract-basics/">Option Contract Basics</a></li><li><a href="../options-chain-reading/">Options Chain Reading</a></li><li><a href="../options-paper-trading-plan/">Options Paper Trading Plan</a></li><li><a href="../options-study-plan/">Options Study Plan</a></li><li><a href="../options-trade-risk-review/">Options Trade Risk Review</a></li><li><a href="../payoff-diagram-builder/">Payoff Diagram Builder</a></li><li><a href="../straddle-strangle-learning/">Straddle and Strangle Learning</a></li><li><a href="../theta-time-decay/">Theta and Time Decay</a></li><li><a href="../vega-implied-volatility/">Vega and Implied Volatility</a></li><li><a href="../vertical-spread-learning/">Vertical Spread Learning</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>
