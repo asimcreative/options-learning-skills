@@ -1,10 +1,10 @@
 ---
 name: covered-call-learning
-description: "Teaches the covered call from the ground up: owning shares and selling a call against them, what the premium buys and what it costs, the capped upside, the full downside that remains, assignment, dividends and how to compare strikes with a written table. Use when someone asks \"how do covered calls work\", \"is selling calls on my shares safe\", \"covered call income\", \"what happens if my covered call gets assigned\", \"covered call vs just holding\", or wants to study writing calls on stock they own."
+description: "Teaches the covered call from the ground up: owning shares and selling a call against them, what the premium pays for, the capped upside, the full downside that remains, assignment, dividends, rolling, and comparing strikes in a written table. Use when someone asks 'how do covered calls work', 'is selling covered calls safe', 'covered call income', 'what happens if my covered call gets assigned', 'covered call vs just holding the stock', 'should I roll my covered call', or wants to study writing calls on stock they own."
 license: MIT
 ---
 
-# Covered Call Learning
+# Covered Calls Explained
 
 A covered call is owning the underlying shares and selling a call option on them. The seller gets paid a premium now and in return agrees to sell the shares at the strike if assigned. It is often described as an "income" strategy. That word hides the trade: the seller gives up gains above the strike and keeps nearly all the losses below. This skill makes the trade visible with numbers before the user thinks about doing it.
 

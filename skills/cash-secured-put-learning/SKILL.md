@@ -1,10 +1,10 @@
 ---
 name: cash-secured-put-learning
-description: "Teaches selling a put with the full purchase cash set aside: the obligation to buy shares at the strike, breakeven, the real worst case, assignment, comparing it with a limit order to buy, and the trap of selling puts on shares you would not want to own. Use when someone asks \"what is a cash secured put\", \"selling puts to buy stock cheaper\", \"how much can I lose selling a put\", \"what happens when my put is assigned\", \"wheel strategy\", or wants to study put selling before trying it."
+description: "Teaches the cash-secured put: selling a put with the full purchase cash set aside, the obligation to buy shares at the strike, breakeven, the real worst case in money, assignment, how it compares with a limit order to buy, and the trap of selling puts on shares you would not want to own. Use when someone asks 'what is a cash secured put', 'selling puts to buy stock cheaper', 'how much can I lose selling a put', 'what happens when my put is assigned', 'the wheel strategy', or wants to study put selling before trying it."
 license: MIT
 ---
 
-# Cash-Secured Put Learning
+# Cash-Secured Puts Explained
 
 Selling a put means accepting an obligation to buy the underlying at the strike if assigned. A cash-secured put is the version where the full amount needed to buy the shares is held in the account for the whole time. The premium is small compared with what is at stake. This skill teaches the obligation first, the income second.
 

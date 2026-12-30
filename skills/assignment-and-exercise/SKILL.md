@@ -1,10 +1,10 @@
 ---
 name: assignment-and-exercise
-description: "Explains how exercise and assignment work: who can exercise and when, how assignment is allocated to sellers, automatic exercise at expiry, early assignment and the dividend case, cash versus physical settlement, and what the account looks like the next morning. Use when someone asks \"what happens if my option is assigned\", \"can I be assigned early\", \"why was my short call assigned before the dividend\", \"what does exercise mean\", \"do I need cash to exercise\", \"I woke up with 100 shares I did not buy\", or is preparing for options that could be exercised."
+description: "Explains how option exercise and assignment work: who can exercise and when, how assignment is allocated to sellers, automatic exercise at expiration, early assignment and the dividend case, cash versus physical settlement, and what the account looks like the next morning. Use when someone asks 'what happens if my option is assigned', 'can I be assigned early', 'why was my short call assigned before the dividend', 'what does exercising an option mean', 'do I need cash to exercise', 'I woke up with 100 shares I did not buy', or holds options that could be exercised."
 license: MIT
 ---
 
-# Assignment and Exercise
+# Option Assignment and Exercise Explained
 
 Exercise is the option holder using the right. Assignment is the seller being told to fulfil the obligation. Most learners study prices and payoffs and only meet assignment when it happens to them, usually with a surprise share position and sometimes a margin call. This skill explains the plumbing in advance, so the learner knows what can happen and what to check with their own broker.
 
@@ -39,7 +39,7 @@ See expiration-day-checklist for what to do in the final days.
 With American-style options, the holder can exercise any time. Holders usually do not, because selling the option keeps its time value while exercising throws it away. Early exercise becomes more likely when:
 
 - **The option is deep in the money with almost no time value left.** There is little to lose by exercising.
-- **A call is in the money just before an ex-dividend date.** Exercising lets the holder own the shares in time to get the dividend. This tends to make sense for the holder when the dividend is larger than the call's remaining time value. A short call seller in that position should expect a real chance of being assigned on exercises made the day before the ex-date, with the notice usually seen the next morning.
+- **A call is in the money just before an ex-dividend date.** Exercising lets the holder own the shares in time to get the dividend. This tends to make sense for the holder when the dividend is larger than the call's remaining time value. A short call seller in that position should expect a real chance of being assigned on exercises made just before the ex-date, with the notice usually seen the next morning. The exact last day to exercise and still receive the dividend depends on the market's settlement cycle, so ask the user to confirm it with the broker rather than assuming.
 - **A put is deep in the money and interest earned on the strike proceeds outweighs the remaining time value.**
 
 Teach the learner to check for each short American-style option: time value left (see option-premium-breakdown) and the next ex-dividend date, from an official company source.

@@ -1,10 +1,10 @@
 ---
 name: option-contract-basics
-description: "Explains what one option contract is in plain words: call or put, buyer or seller, strike, expiry, premium, contract multiplier, exercise style and settlement, using the user's real contract specification. Use when someone asks \"what is a call option\", \"what does buying a put mean\", \"what is a strike price\", \"how many shares is one contract\", \"what is the difference between American and European options\", or is starting to learn options from zero."
+description: "Explains options for beginners in plain words: what a call option and a put option are, buyer versus seller, strike price, expiration date, premium, the contract multiplier, American versus European style and cash versus physical settlement, checked against the user's real contract specification. Use when someone asks 'what is a call option', 'what is a put option', 'options trading for beginners', 'what is a strike price', 'how many shares is one option contract', 'American vs European options', or is starting to learn options from zero."
 license: MIT
 ---
 
-# Option Contract Basics
+# Options Basics: What an Option Contract Is
 
 An option is a contract between two sides. The buyer pays money now for a right. The seller takes that money and accepts an obligation. Almost every beginner mistake in options comes from mixing up which side holds the right and which side holds the duty. This skill teaches the parts of one contract, checked against the real specification of the contract the user is looking at, before any strategy talk begins.
 
@@ -19,12 +19,12 @@ An option is a contract between two sides. The buyer pays money now for a right.
 
 Teach these as a grid, because every strategy is built from them.
 
-| Position | Pays or receives premium | Right or obligation | Gains when |
+| Position | Pays or receives premium | Right or obligation | Profits at expiry when |
 |---|---|---|---|
-| Long call (buy a call) | Pays | Right to buy the underlying at the strike | Price rises above strike plus premium |
-| Short call (sell a call) | Receives | Must sell at the strike if assigned | Price stays at or below the strike |
-| Long put (buy a put) | Pays | Right to sell the underlying at the strike | Price falls below strike minus premium |
-| Short put (sell a put) | Receives | Must buy at the strike if assigned | Price stays at or above the strike |
+| Long call (buy a call) | Pays | Right to buy the underlying at the strike | Price ends above strike plus premium |
+| Short call (sell a call) | Receives | Must sell at the strike if assigned | Price ends below strike plus premium (keeps all of it at or below the strike) |
+| Long put (buy a put) | Pays | Right to sell the underlying at the strike | Price ends below strike minus premium |
+| Short put (sell a put) | Receives | Must buy at the strike if assigned | Price ends above strike minus premium (keeps all of it at or above the strike) |
 
 A useful sentence to check understanding: "The buyer chooses. The seller waits to be told." If the user can say who chooses in each row, they have the core idea.
 
@@ -35,7 +35,7 @@ A useful sentence to check understanding: "The buyer chooses. The seller waits t
 - **Expiry.** The last day the option exists. Ask the user to find the exact last trading time and the exercise cut-off in the broker's help pages, because the last trading moment and the exercise deadline can differ.
 - **Premium.** The price of the option, quoted per unit of the underlying in most markets.
 - **Multiplier.** How many units one contract covers. Many listed stock options cover 100 shares, but this is not universal: mini contracts, index contracts, futures options and contracts adjusted after a split or merger use other sizes. Always read the multiplier from the contract specification or the option chain details.
-- **Exercise style.** American style can be exercised on any business day up to expiry. European style can be exercised only at expiry. Style is set per product, not per broker.
+- **Exercise style.** American style can be exercised on any business day up to expiry. European style can be exercised only at expiry. Style is set per product, not per broker. Note the names are about the exercise rule, not the place: many European exchanges list American-style options, and many US index options are European style.
 - **Settlement.** Physical settlement delivers the underlying (shares change hands). Cash settlement pays the difference in money. Ask the user which one their contract uses, since it changes what lands in the account after expiry.
 
 ## Turning a quote into money

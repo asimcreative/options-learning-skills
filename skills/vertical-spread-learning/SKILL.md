@@ -1,10 +1,10 @@
 ---
 name: vertical-spread-learning
-description: "Teaches the four vertical spreads (bull call, bear put, bull put, bear call): debit versus credit, maximum gain and loss, breakevens, how width and strike choice trade off, and the hidden risks of early assignment and pin risk on the short leg. Use when someone asks \"what is a credit spread\", \"debit spread vs credit spread\", \"max loss on a put spread\", \"how do bull call spreads work\", \"what happens if the short leg of my spread is assigned\", or wants a defined-risk alternative to buying or selling a single option."
+description: "Teaches the four vertical spreads (bull call, bear put, bull put, bear call): debit versus credit, maximum gain and loss, breakevens, how width and strike choice trade off, and the hidden risks of early assignment and pin risk on the short leg. Use when someone asks 'what is a credit spread', 'debit spread vs credit spread', 'max loss on a put spread', 'how do bull call spreads work', 'what happens if the short leg of my spread is assigned', or wants a defined-risk alternative to a single option."
 license: MIT
 ---
 
-# Vertical Spread Learning
+# Vertical Spreads Explained: Debit and Credit Spreads
 
 A vertical spread is one bought option and one sold option of the same type (both calls or both puts), same underlying, same expiry, different strikes. The second leg caps both the best and worst outcome. Spreads are often a learner's first step into multi-leg positions because the risk is defined at expiry. "Defined" does not mean small, and the short leg brings assignment risk with it. This skill makes all four spreads concrete.
 
@@ -65,7 +65,7 @@ Have the user build two versions of the same idea with different widths and comp
 ## Risks the formulas hide
 
 - **Early assignment on the short leg.** With American-style options, the short leg can be assigned before expiry, most often when deep in the money with little time value, or a short call just before an ex-dividend date. The account then holds a stock position plus the remaining long option. The long leg still protects at expiry, but the account may need margin or cash in the meantime and may face a margin call. Ask the user to read their broker's policy.
-- **Pin risk at expiry.** If the underlying closes near the short strike, the user may not know until after the close whether they will be assigned. If the short leg is assigned and the long leg expires out of the money, the user holds shares or a short share position over the weekend with no protection. See expiration-day-checklist.
+- **Pin risk at expiry.** If the underlying closes near the short strike, the user may not know until after the close whether they will be assigned. If the short leg is assigned and the long leg expires out of the money, the user holds shares or a short share position until the next trading day, often over a weekend, with no protection. See expiration-day-checklist.
 - **Legging.** Entering or exiting the two legs as separate orders exposes the user to price moves between fills. Many platforms offer a single spread order; check how it works on theirs.
 - **Gaps through both strikes.** The maximum loss at expiry is fixed, but before expiry a sharp move can show the full loss on screen quickly.
 - **Closing costs.** Spreads near the maximum value can be expensive to close because of two bid-ask spreads.

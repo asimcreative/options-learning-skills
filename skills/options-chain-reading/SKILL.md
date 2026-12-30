@@ -1,10 +1,10 @@
 ---
 name: options-chain-reading
-description: "Walks a learner through an option chain column by column: bid, ask, last, mark, volume, open interest, implied volatility and Greeks, then judges liquidity and the real cost of crossing the spread. Use when someone asks \"how do I read an option chain\", \"what is open interest\", \"bid ask spread on options\", \"why did my order not fill\", \"what does volume mean on options\", or pastes a chain screenshot and wants it explained."
+description: "Walks a learner through an options chain column by column (bid, ask, last, mark, volume, open interest, implied volatility and the Greeks), then judges liquidity and the real money cost of crossing the bid-ask spread. Use when someone asks 'how do I read an option chain', 'what is open interest', 'volume vs open interest', 'bid ask spread on options', 'why did my option order not fill', 'what does mark price mean', or pastes a chain screenshot and wants it explained."
 license: MIT
 ---
 
-# Options Chain Reading
+# How to Read an Options Chain
 
 An option chain is a table of every listed contract for one underlying, grouped by expiry. It packs a lot onto one screen and most platforms lay it out differently. This skill teaches a learner to read any chain in a fixed order and to spot contracts that are expensive to trade simply because few people trade them.
 

@@ -1,10 +1,10 @@
 ---
 name: options-trade-risk-review
-description: "Reviews a proposed options position before the user decides on it: confirms the legs, computes maximum loss and gain in money with fees, breakevens, share-equivalent exposure, events before expiry, liquidity, assignment exposure and fit against the user's own risk limit, then reports gaps plainly. Use when someone says \"check my options trade\", \"is this position too risky\", \"what can go wrong with this trade\", \"review my spread before I place it\", \"what is my real risk here\", or pastes an order ticket for a second look."
+description: "Reviews a proposed options position before the user decides on it: confirms every leg, computes maximum loss and gain in money with fees, breakevens, share-equivalent exposure, events before expiration, liquidity, assignment exposure and fit against the user's own risk limit, then reports gaps plainly. Use when someone says 'check my options trade', 'is this position too risky', 'what can go wrong with this trade', 'review my spread before I place it', 'what is my real risk here', or pastes an order ticket for a second look."
 license: MIT
 ---
 
-# Options Trade Risk Review
+# Options Trade Risk Check Before You Place It
 
 People usually ask for a second look at a trade when they have already half decided to place it. The job here is not to say yes or no. It is to make every risk in the position visible in money, check it against the user's own rules, and flag anything they have missed. The agent reviews. The user decides and places any order.
 

@@ -1,10 +1,10 @@
 ---
 name: straddle-strangle-learning
-description: "Teaches straddles and strangles, the positions that bet on the size of a move rather than its direction: long versions that need a big move to pay for two premiums, short versions with large or unlimited loss, two breakevens, the link to the market's priced-in move, and why they are common around earnings. Use when someone asks \"what is a straddle\", \"long strangle vs straddle\", \"how to trade earnings with options\", \"how big a move do I need for a straddle\", \"short strangle risk\", or wants to study volatility positions."
+description: "Teaches straddles and strangles, the positions that bet on the size of a move rather than its direction: long versions that need a big move to pay for two premiums, short versions with large or unlimited loss, the two breakevens, the move the market has priced in, and IV crush around earnings. Use when someone asks 'what is a straddle', 'straddle vs strangle', 'how to trade earnings with options', 'how big a move do I need for a straddle', 'short strangle risk', 'earnings expected move', or wants to study volatility positions."
 license: MIT
 ---
 
-# Straddle and Strangle Learning
+# Straddles and Strangles Explained
 
 A straddle is a call and a put on the same underlying, same expiry, same strike. A strangle uses a call above the price and a put below it. Bought, they profit from a large move in either direction. Sold, they profit if the price stays inside a range. In both cases, the learner is really trading the size of the move against what the market has already priced in. This skill teaches the arithmetic and the risks of each side.
 
@@ -57,10 +57,10 @@ Have the user estimate, with the platform's analysis tool, the straddle value th
 | | Straddle | Strangle |
 |---|---|---|
 | Cost | Higher | Lower |
-| Move needed to profit | Smaller relative to cost | Larger, because strikes start away from the price |
+| Move needed to reach a breakeven | Smaller | Larger, because strikes start away from the price |
 | Max loss zone (long) | One price, the strike | A range between the strikes |
 
-Neither is better in general. The strangle is cheaper because it needs a bigger move.
+Neither is better in general. The strangle is cheaper, and the price of that is needing a bigger move. Have the user compute both breakeven distances on the same chain to see it.
 
 ## Selling straddles and strangles
 

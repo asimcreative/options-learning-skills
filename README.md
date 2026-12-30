@@ -1,6 +1,6 @@
-# Options Learning Skills: 19 agent skills for learning how options work: payoffs, the Greeks in plain words, assignment and the risks of selling
+# Options Learning Skills: 19 agent skills for learning options trading from zero: calls and puts, the options chain, payoff diagrams, the Greeks, assignment and the real risks of selling
 
-**Options Learning Skills is a free, open-source collection of 19 agent skills for learning how options work, from a single contract to spreads, the Greeks, assignment and the risks of selling. Each skill is a SKILL.md file that teaches an agent to explain one topic in plain words, with checkable arithmetic, worked examples and questions that test understanding. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.**
+**Options Learning Skills is a free, open-source collection of 19 agent skills for learning options trading as a beginner: how calls and puts work, how to read an options chain, payoff diagrams, the Greeks (delta, gamma, theta and vega), implied volatility, covered calls, cash-secured puts, vertical spreads, assignment and expiration. Each skill is a SKILL.md file that teaches an agent to explain one topic in plain words, with checkable arithmetic, worked examples and questions that test understanding. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.**
 
 [![CI](https://github.com/asimcreative/options-learning-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/options-learning-skills/actions/workflows/ci.yml) [![Skills: 19](https://img.shields.io/badge/skills-19-0c6b4e.svg)](#all-19-skills) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -35,36 +35,36 @@ To install by hand, copy a folder from `skills/` into your agent's skills folder
 
 | Skill | What it does |
 | --- | --- |
-| [assignment-and-exercise](skills/assignment-and-exercise/SKILL.md) | Explains how exercise and assignment work: who can exercise and when, how assignment is allocated to sellers, automatic exercise at expiry, early assignment and the dividend case, cash versus physical settlement, and what the account looks like the next morning. |
-| [buying-calls-and-puts](skills/buying-calls-and-puts/SKILL.md) | Teaches a beginner what really happens when they buy a call or a put: the three things that must go right (direction, size of move, timing), breakeven, the choice between strikes and expiries as a trade-off, and when buying a put works as insurance on shares. |
-| [cash-secured-put-learning](skills/cash-secured-put-learning/SKILL.md) | Teaches selling a put with the full purchase cash set aside: the obligation to buy shares at the strike, breakeven, the real worst case, assignment, comparing it with a limit order to buy, and the trap of selling puts on shares you would not want to own. |
-| [covered-call-learning](skills/covered-call-learning/SKILL.md) | Teaches the covered call from the ground up: owning shares and selling a call against them, what the premium buys and what it costs, the capped upside, the full downside that remains, assignment, dividends and how to compare strikes with a written table. |
-| [delta-explained](skills/delta-explained/SKILL.md) | Teaches delta in plain words: how much an option's price moves for a small move in the underlying, why calls and puts have opposite signs, how to turn it into a share-equivalent position size, and why delta is only a rough stand-in for the chance of finishing in the money. |
-| [expiration-day-checklist](skills/expiration-day-checklist/SKILL.md) | Runs a step-by-step review of every option position in the days before it expires: which legs are in, near or out of the money, what automatic exercise and assignment would do to the account, pin risk on short strikes, cash and margin needs, and a written decision for each leg. |
-| [gamma-explained](skills/gamma-explained/SKILL.md) | Explains gamma as the speed at which delta changes, why it peaks for at-the-money options close to expiry, why long options gain from it and short options suffer from it, and how to estimate a position's exposure after a larger move. |
-| [naked-option-selling-risks](skills/naked-option-selling-risks/SKILL.md) | Explains, with stress tests, why selling options without the shares, cash or a protective option behind them carries large or unlimited loss: gap scenarios, margin that grows as the trade goes wrong, forced liquidation, short squeezes and the "small wins, rare huge loss" pattern. |
-| [option-contract-basics](skills/option-contract-basics/SKILL.md) | Explains what one option contract is in plain words: call or put, buyer or seller, strike, expiry, premium, contract multiplier, exercise style and settlement, using the user's real contract specification. |
-| [option-premium-breakdown](skills/option-premium-breakdown/SKILL.md) | Splits an option's price into intrinsic value and time value, labels it in, at or out of the money, and explains what pushes the premium up or down (underlying price, time left, implied volatility, interest rates, dividends). |
-| [options-chain-reading](skills/options-chain-reading/SKILL.md) | Walks a learner through an option chain column by column: bid, ask, last, mark, volume, open interest, implied volatility and Greeks, then judges liquidity and the real cost of crossing the spread. |
-| [options-paper-trading-plan](skills/options-paper-trading-plan/SKILL.md) | Sets up a structured practice period with simulated options trades: a written practice plan, a trade log with Greeks and reasons at entry, realistic fills at bid and ask, weekly reviews, and clear conditions the learner sets for themselves before considering real money. |
-| [options-study-plan](skills/options-study-plan/SKILL.md) | Builds a personal step-by-step plan for learning options from zero, ordered so each idea rests on the last: contract basics, premiums, payoffs, each Greek, buying, covered selling, spreads, assignment and expiry, then paper practice, with a quick check at each step. |
-| [options-trade-risk-review](skills/options-trade-risk-review/SKILL.md) | Reviews a proposed options position before the user decides on it: confirms the legs, computes maximum loss and gain in money with fees, breakevens, share-equivalent exposure, events before expiry, liquidity, assignment exposure and fit against the user's own risk limit, then reports gaps plainly. |
-| [payoff-diagram-builder](skills/payoff-diagram-builder/SKILL.md) | Builds an at-expiry profit and loss table and a simple payoff diagram for single options, stock plus options, and multi-leg positions, and reads off maximum gain, maximum loss and breakeven prices. |
-| [straddle-strangle-learning](skills/straddle-strangle-learning/SKILL.md) | Teaches straddles and strangles, the positions that bet on the size of a move rather than its direction: long versions that need a big move to pay for two premiums, short versions with large or unlimited loss, two breakevens, the link to the market's priced-in move, and why they are common around earnings. |
-| [theta-time-decay](skills/theta-time-decay/SKILL.md) | Explains theta and time decay: how much value an option loses per day with nothing else changing, why decay is uneven and speeds up for near-the-money options close to expiry, how weekends and quiet days are treated, and what decay means for buyers and sellers. |
-| [vega-implied-volatility](skills/vega-implied-volatility/SKILL.md) | Teaches implied volatility and vega: what implied volatility measures, how to turn it into a rough expected move, how vega sizes the effect of a volatility change on a premium, and why premiums often drop after earnings or other scheduled news (volatility crush). |
+| [assignment-and-exercise](skills/assignment-and-exercise/SKILL.md) | Explains how option exercise and assignment work: who can exercise and when, how assignment is allocated to sellers, automatic exercise at expiration, early assignment and the dividend case, cash versus physical settlement, and what the account looks like the next morning. |
+| [buying-calls-and-puts](skills/buying-calls-and-puts/SKILL.md) | Teaches what really happens when you buy a call or buy a put: the three things that must go right (direction, size of move, timing), the breakeven price, choosing strike and expiration as a trade-off, sizing by money at risk, and the protective put as insurance on shares. |
+| [cash-secured-put-learning](skills/cash-secured-put-learning/SKILL.md) | Teaches the cash-secured put: selling a put with the full purchase cash set aside, the obligation to buy shares at the strike, breakeven, the real worst case in money, assignment, how it compares with a limit order to buy, and the trap of selling puts on shares you would not want to own. |
+| [covered-call-learning](skills/covered-call-learning/SKILL.md) | Teaches the covered call from the ground up: owning shares and selling a call against them, what the premium pays for, the capped upside, the full downside that remains, assignment, dividends, rolling, and comparing strikes in a written table. |
+| [delta-explained](skills/delta-explained/SKILL.md) | Teaches option delta in plain words: how much an option's price moves for a small move in the underlying, why calls and puts have opposite signs, how to turn a position into share-equivalent exposure, and why delta is only a rough stand-in for the chance of finishing in the money. |
+| [expiration-day-checklist](skills/expiration-day-checklist/SKILL.md) | Runs a step-by-step review of every option position in the days before expiration: which legs are in, near or out of the money, what automatic exercise and assignment would do to the account, pin risk on short strikes, cash and margin needs, and a written decision for each leg. |
+| [gamma-explained](skills/gamma-explained/SKILL.md) | Explains option gamma as the speed at which delta changes, why it peaks for at-the-money options close to expiration, why long options gain from it and short options suffer from it, and how to estimate a position's exposure after a larger move. |
+| [naked-option-selling-risks](skills/naked-option-selling-risks/SKILL.md) | Explains, with stress tests, why selling options without the shares, cash or a protective option behind them carries large or unlimited loss: overnight gaps, margin that grows as the trade goes wrong, forced liquidation, short squeezes and the small-wins, rare-huge-loss pattern. |
+| [option-contract-basics](skills/option-contract-basics/SKILL.md) | Explains options for beginners in plain words: what a call option and a put option are, buyer versus seller, strike price, expiration date, premium, the contract multiplier, American versus European style and cash versus physical settlement, checked against the user's real contract specification. |
+| [option-premium-breakdown](skills/option-premium-breakdown/SKILL.md) | Splits an option's price into intrinsic value and time (extrinsic) value, labels it in the money, at the money or out of the money, and explains what moves the premium: the underlying price, time left, implied volatility, interest rates and dividends. |
+| [options-chain-reading](skills/options-chain-reading/SKILL.md) | Walks a learner through an options chain column by column (bid, ask, last, mark, volume, open interest, implied volatility and the Greeks), then judges liquidity and the real money cost of crossing the bid-ask spread. |
+| [options-paper-trading-plan](skills/options-paper-trading-plan/SKILL.md) | Sets up a structured practice period with simulated options trades: a written practice plan, a trading journal with Greeks and reasons at entry, realistic fills at bid and ask, weekly reviews, and conditions the learner sets for themselves before considering real money. |
+| [options-study-plan](skills/options-study-plan/SKILL.md) | Builds a personal step-by-step plan for learning options from zero, ordered so each idea rests on the last: contract basics, premiums, the options chain, payoffs, each Greek, buying, covered selling, spreads, assignment and expiration, then paper practice, with a short check at each step. |
+| [options-trade-risk-review](skills/options-trade-risk-review/SKILL.md) | Reviews a proposed options position before the user decides on it: confirms every leg, computes maximum loss and gain in money with fees, breakevens, share-equivalent exposure, events before expiration, liquidity, assignment exposure and fit against the user's own risk limit, then reports gaps plainly. |
+| [payoff-diagram-builder](skills/payoff-diagram-builder/SKILL.md) | Builds an at-expiration profit and loss table and payoff diagram for single options, stock plus options and multi-leg spreads, with a small included script, and reads off maximum gain, maximum loss and breakeven prices in money. |
+| [straddle-strangle-learning](skills/straddle-strangle-learning/SKILL.md) | Teaches straddles and strangles, the positions that bet on the size of a move rather than its direction: long versions that need a big move to pay for two premiums, short versions with large or unlimited loss, the two breakevens, the move the market has priced in, and IV crush around earnings. |
+| [theta-time-decay](skills/theta-time-decay/SKILL.md) | Explains theta and option time decay: how much value an option loses per day with nothing else changing, why decay is uneven and speeds up for near-the-money options close to expiration, how weekends are treated, and what decay means for buyers and sellers. |
+| [vega-implied-volatility](skills/vega-implied-volatility/SKILL.md) | Teaches implied volatility and vega: what IV measures, how to turn it into a rough expected move, how vega sizes the effect of a volatility change on a premium, implied versus historical volatility, skew, and why premiums often drop after earnings (IV crush). |
 | [vertical-spread-learning](skills/vertical-spread-learning/SKILL.md) | Teaches the four vertical spreads (bull call, bear put, bull put, bear call): debit versus credit, maximum gain and loss, breakevens, how width and strike choice trade off, and the hidden risks of early assignment and pin risk on the short leg. |
 
 ## Good skills to try first
 
 | Your problem | Skill |
 | --- | --- |
-| I want to learn options but I do not know where to start | [options-study-plan](skills/options-study-plan/SKILL.md) |
-| Show me what this option position pays at different prices | [payoff-diagram-builder](skills/payoff-diagram-builder/SKILL.md) |
-| My call lost value even though the stock went up | [option-premium-breakdown](skills/option-premium-breakdown/SKILL.md) |
-| What happens if my short option gets assigned? | [assignment-and-exercise](skills/assignment-and-exercise/SKILL.md) |
+| I want to learn options trading but I do not know where to start | [options-study-plan](skills/options-study-plan/SKILL.md) |
+| How much do I make or lose on this option at different stock prices? | [payoff-diagram-builder](skills/payoff-diagram-builder/SKILL.md) |
+| My call lost money even though the stock went up | [option-premium-breakdown](skills/option-premium-breakdown/SKILL.md) |
+| My short put got assigned and now I own shares I did not plan to buy | [assignment-and-exercise](skills/assignment-and-exercise/SKILL.md) |
 | My options expire this Friday and I am not sure what to do | [expiration-day-checklist](skills/expiration-day-checklist/SKILL.md) |
-| Check the real risk of this spread before I place it | [options-trade-risk-review](skills/options-trade-risk-review/SKILL.md) |
+| Check the real risk of this credit spread before I place it | [options-trade-risk-review](skills/options-trade-risk-review/SKILL.md) |
 
 ## Who it is for
 
@@ -96,25 +96,25 @@ You can also name a skill yourself: "Use the options-study-plan skill."
 
 A call gives the buyer the right to buy the underlying at the strike price until expiry. A put gives the buyer the right to sell it at the strike. The seller of either option takes the matching obligation in return for the premium.
 
-### How much can I lose buying an option?
+### How much can you lose buying options?
 
-When you buy a call or a put, the most you can lose is the premium you paid plus fees, and that full loss is a common outcome if the option expires out of the money. Remember that the premium shown is usually per share, so multiply by the contract multiplier.
+When you buy a call or a put, the most you can lose is the premium you paid plus fees, and losing all of it is a common outcome when an option expires out of the money. The premium shown is usually per share, so multiply it by the contract multiplier (often 100) to get the money at risk.
 
-### Why is selling options riskier than buying them?
+### Is selling options riskier than buying them?
 
 A seller receives a fixed premium but takes on an obligation whose loss can be much larger. A short call without the shares has no upper limit on its loss, and a short put can lose almost the full strike value if the underlying falls to zero.
 
 ### What are the option Greeks in simple terms?
 
-Delta is how much the option moves for a small move in the underlying. Gamma is how fast delta changes. Theta is the value lost per day from time passing, and vega is the change for a one point move in implied volatility.
+Delta is how much the option price moves for a small move in the underlying. Gamma is how fast delta changes. Theta is the value lost per day from time passing, and vega is the change in price for a one point move in implied volatility.
 
-### What does it mean when an option is assigned?
+### What happens when an option is assigned?
 
-Assignment means the seller is required to fulfil the contract because a holder exercised. For a physically settled stock option, the seller of a call delivers shares at the strike and the seller of a put buys shares at the strike.
+Assignment means the seller must fulfil the contract because a holder exercised. For a physically settled stock option, the seller of a call delivers shares at the strike and the seller of a put buys shares at the strike; for a cash-settled option, money changes hands instead.
 
-### Can these skills tell me which options to trade?
+### What is IV crush in options?
 
-No. They teach how options work and help check the arithmetic of a position. They never recommend trades or place orders, and you should talk with a licensed professional before trading real money.
+IV crush is the drop in implied volatility, and so in option premiums, that often follows a scheduled event such as an earnings report once the uncertainty has passed. A buyer can be right about the direction of the move and still lose money if the fall in implied volatility outweighs the gain.
 
 ### What are agent skills?
 

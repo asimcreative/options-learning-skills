@@ -1,10 +1,10 @@
 ---
 name: delta-explained
-description: "Teaches delta in plain words: how much an option's price moves for a small move in the underlying, why calls and puts have opposite signs, how to turn it into a share-equivalent position size, and why delta is only a rough stand-in for the chance of finishing in the money. Use when someone asks \"what is delta\", \"what does a delta of 0.30 mean\", \"how many shares is my option position like\", \"position delta\", \"delta neutral\", or is confused by the delta column on a chain."
+description: "Teaches option delta in plain words: how much an option's price moves for a small move in the underlying, why calls and puts have opposite signs, how to turn a position into share-equivalent exposure, and why delta is only a rough stand-in for the chance of finishing in the money. Use when someone asks 'what is delta in options', 'what does a 0.30 delta mean', 'is delta the probability of profit', 'how many shares is my option position like', 'position delta', 'delta neutral', or is confused by the delta column on a chain."
 license: MIT
 ---
 
-# Delta Explained
+# Option Delta Explained
 
 Delta answers one question: if the underlying moves up by one unit, roughly how much does this option's price change? It is the first Greek to learn because it turns a confusing option position into something a stock trader already understands, a number of shares. This skill teaches the idea, the arithmetic and the places where delta misleads.
 

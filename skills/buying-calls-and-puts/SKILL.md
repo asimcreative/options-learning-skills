@@ -1,10 +1,10 @@
 ---
 name: buying-calls-and-puts
-description: "Teaches a beginner what really happens when they buy a call or a put: the three things that must go right (direction, size of move, timing), breakeven, the choice between strikes and expiries as a trade-off, and when buying a put works as insurance on shares. Use when someone asks \"should I buy calls instead of shares\", \"how do long calls work\", \"buying puts to bet on a drop\", \"protective put\", \"why did my call expire worthless\", or is planning to study a long option position."
+description: "Teaches what really happens when you buy a call or buy a put: the three things that must go right (direction, size of move, timing), the breakeven price, choosing strike and expiration as a trade-off, sizing by money at risk, and the protective put as insurance on shares. Use when someone asks 'should I buy calls instead of shares', 'how do long calls work', 'buying puts to bet on a drop', 'what is a protective put', 'which strike should I pick', 'why did my call expire worthless', or plans to study a long option position."
 license: MIT
 ---
 
-# Buying Calls and Puts
+# Buying Call and Put Options for Beginners
 
 Buying an option caps the loss at the money paid. That makes it look like the safe way to start, and in one sense it is: the buyer cannot lose more than the premium plus fees. But a capped loss is still a loss, and long options can lose all of it even when the underlying moves the right way, if the move comes too late or is too small. This skill teaches what has to go right and how to compare choices.
 
@@ -31,7 +31,7 @@ Hypothetical: underlying at 100, 60 days to expiry, multiplier 100.
 
 | Strike | Premium | Breakeven at expiry | Delta (illustrative) | Cost per contract |
 |---|---|---|---|---|
-| 90 call (ITM) | 12.50 | 102.50 | 0.80 | 1,250 |
+| 90 call (ITM) | 11.70 | 101.70 | 0.80 | 1,170 |
 | 100 call (ATM) | 5.50 | 105.50 | 0.52 | 550 |
 | 110 call (OTM) | 2.00 | 112.00 | 0.25 | 200 |
 
@@ -39,13 +39,13 @@ What the table teaches:
 
 - The OTM call is cheapest but needs the largest move to break even.
 - The ITM call behaves most like shares and needs the smallest move, but costs most.
-- If the underlying ends at 108, the 90 call is up, the 100 call is up, and the 110 call has lost everything. Have the user compute each.
+- If the underlying ends at 108, the 90 call is up 6.30, the 100 call is up 2.50, and the 110 call has lost all 2.00. Have the user compute each before showing the answers. Per contract that is +630, +250 and -200: the cheapest contract had the worst result for an 8% rise.
 
 There is no correct strike. It is a trade-off between cost, the move needed and how much the position behaves like shares.
 
 ## Comparing expiries
 
-Longer expiries cost more but decay more slowly per day and give the idea more time. Shorter expiries are cheaper but need the move to happen fast and lose time value quickly near the end. Ask the user to compare the same strike across two expiries and compute the daily decay as a share of premium for each. See theta-time-decay.
+Longer expiries cost more in money but usually decay more slowly per day and give the idea more time. Shorter expiries are cheaper but need the move to happen fast and lose time value quickly near the end. Ask the user to compare the same strike across two expiries and compute the daily decay as a share of premium for each. See theta-time-decay.
 
 ## Sizing in money, not contracts
 

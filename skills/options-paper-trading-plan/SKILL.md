@@ -1,10 +1,10 @@
 ---
 name: options-paper-trading-plan
-description: "Sets up a structured practice period with simulated options trades: a written practice plan, a trade log with Greeks and reasons at entry, realistic fills at bid and ask, weekly reviews, and clear conditions the learner sets for themselves before considering real money. Use when someone says \"I want to practice options first\", \"paper trading options\", \"options simulator\", \"how do I practise without losing money\", \"options trading journal\", or wants a learning routine with simulated trades."
+description: "Sets up a structured practice period with simulated options trades: a written practice plan, a trading journal with Greeks and reasons at entry, realistic fills at bid and ask, weekly reviews, and conditions the learner sets for themselves before considering real money. Use when someone says 'I want to practice options first', 'paper trading options', 'options simulator', 'how do I practise options without losing money', 'options trading journal template', or wants a learning routine with simulated trades."
 license: MIT
 ---
 
-# Options Paper Trading Plan
+# Options Paper Trading Plan and Journal
 
 Paper trading lets a learner make every options mistake once, at no cost. It only works if the practice is honest: realistic prices, written reasons, and a review that looks at the process, not just the score. This skill builds that routine. It is for learning mechanics and habits, not for proving that a method makes money.
 

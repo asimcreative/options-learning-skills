@@ -1,10 +1,10 @@
 ---
 name: expiration-day-checklist
-description: "Runs a step-by-step review of every option position in the days before it expires: which legs are in, near or out of the money, what automatic exercise and assignment would do to the account, pin risk on short strikes, cash and margin needs, and a written decision for each leg. Use when someone says \"my options expire Friday\", \"what happens at expiration\", \"should I close before expiry\", \"pin risk\", \"expiring options checklist\", \"what if my option is just in the money at the close\", or holds options close to expiry."
+description: "Runs a step-by-step review of every option position in the days before expiration: which legs are in, near or out of the money, what automatic exercise and assignment would do to the account, pin risk on short strikes, cash and margin needs, and a written decision for each leg. Use when someone says 'my options expire Friday', 'what happens when options expire', 'should I close my option before expiration', 'what is pin risk', 'expiring options checklist', 'what if my option is just in the money at the close', or holds options close to expiry."
 license: MIT
 ---
 
-# Expiration Day Checklist
+# Options Expiration Day Checklist
 
 The last days before expiry compress many risks into a short window: fast time decay, large gamma, assignment decisions and after-hours moves. Most bad expiry surprises come from not deciding in advance. This skill walks the user through every expiring leg and ends with a written plan for each. The agent prepares the plan; the user makes every decision and places any order.
 
@@ -37,7 +37,7 @@ For each leg, write down the default outcome:
 - **Short, ITM at expiry:** likely assigned. Shares delivered or received at the strike, or cash paid.
 - **Near the money:** uncertain until after the close. This is pin risk.
 
-Then translate each physically settled outcome into money: strike x multiplier x contracts. Ask: can the account pay for or hold the resulting share position on Monday morning, including any margin it needs?
+Then translate each physically settled outcome into money: strike x multiplier x contracts. Ask: can the account pay for or hold the resulting share position on the next trading day, including any margin it needs?
 
 ## Step 3: Pin risk on spreads and short options
 
@@ -45,7 +45,7 @@ Pin risk is not knowing, at the close, whether a short option will be assigned. 
 
 - A short leg is near the money and its protective long leg is out of the money. If the short is assigned and the long expires, the user wakes up with unhedged shares.
 - The underlying can still move after the last trading moment, for example on after-hours news, while exercise decisions are still open.
-- A weekend follows, so the unhedged position sits through two days without the chance to trade.
+- A weekend or holiday follows, so the unhedged position sits through days without the chance to trade.
 
 Ask the user how they would feel holding the worst-case share position over the weekend. If the answer is "not fine", the plan for that leg should not be "wait and see".
 

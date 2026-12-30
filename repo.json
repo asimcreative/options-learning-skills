@@ -1,28 +1,85 @@
 {
   "name": "options-learning-skills",
   "title": "Options Learning Skills",
-  "headline": "learning how options work: payoffs, the Greeks in plain words, assignment and the risks of selling",
-  "description": "Agent skills for learning options: payoffs, Greeks, assignment, risk",
-  "intro": "Options Learning Skills is a free, open-source collection of 19 agent skills for learning how options work, from a single contract to spreads, the Greeks, assignment and the risks of selling. Each skill is a SKILL.md file that teaches an agent to explain one topic in plain words, with checkable arithmetic, worked examples and questions that test understanding. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "headline": "learning options trading from zero: calls and puts, the options chain, payoff diagrams, the Greeks, assignment and the real risks of selling",
+  "description": "Learn options trading: free agent skills on calls, puts and the Greeks",
+  "intro": "Options Learning Skills is a free, open-source collection of 19 agent skills for learning options trading as a beginner: how calls and puts work, how to read an options chain, payoff diagrams, the Greeks (delta, gamma, theta and vega), implied volatility, covered calls, cash-secured puts, vertical spreads, assignment and expiration. Each skill is a SKILL.md file that teaches an agent to explain one topic in plain words, with checkable arithmetic, worked examples and questions that test understanding. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
   "audience": "For beginners who want to understand options before they ever trade one, stock investors who are curious about covered calls or protective puts, students on a finance course, and anyone who has been shown an options strategy and wants to know what can really go wrong. The skills give an agent a fixed teaching order, payoff tables and a small payoff script, plain explanations of delta, gamma, theta and vega, and step-by-step reviews of assignment, expiry and selling risk. The agent explains and calculates; it never recommends a trade or places an order.",
   "notice": "These skills are for education only. They are not financial advice. Options can lose all the money paid, and selling options can lose more than the money in the account. Check your broker's risk disclosure and talk with a licensed professional before trading.",
   "accent": "#23395b",
   "category": "productivity",
-  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "options", "options-trading", "options-education", "option-greeks", "payoff-diagram", "implied-volatility", "covered-call", "cash-secured-put", "vertical-spread", "derivatives", "financial-education", "investing"],
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "options",
+    "options-trading",
+    "options-education",
+    "options-strategies",
+    "option-greeks",
+    "stock-options",
+    "payoff-diagram",
+    "implied-volatility",
+    "covered-call",
+    "cash-secured-put",
+    "vertical-spread",
+    "derivatives",
+    "financial-education",
+    "trading-education",
+    "investing"
+  ],
   "tryFirst": [
-    { "problem": "I want to learn options but I do not know where to start", "skill": "options-study-plan" },
-    { "problem": "Show me what this option position pays at different prices", "skill": "payoff-diagram-builder" },
-    { "problem": "My call lost value even though the stock went up", "skill": "option-premium-breakdown" },
-    { "problem": "What happens if my short option gets assigned?", "skill": "assignment-and-exercise" },
-    { "problem": "My options expire this Friday and I am not sure what to do", "skill": "expiration-day-checklist" },
-    { "problem": "Check the real risk of this spread before I place it", "skill": "options-trade-risk-review" }
+    {
+      "problem": "I want to learn options trading but I do not know where to start",
+      "skill": "options-study-plan"
+    },
+    {
+      "problem": "How much do I make or lose on this option at different stock prices?",
+      "skill": "payoff-diagram-builder"
+    },
+    {
+      "problem": "My call lost money even though the stock went up",
+      "skill": "option-premium-breakdown"
+    },
+    {
+      "problem": "My short put got assigned and now I own shares I did not plan to buy",
+      "skill": "assignment-and-exercise"
+    },
+    {
+      "problem": "My options expire this Friday and I am not sure what to do",
+      "skill": "expiration-day-checklist"
+    },
+    {
+      "problem": "Check the real risk of this credit spread before I place it",
+      "skill": "options-trade-risk-review"
+    }
   ],
   "faq": [
-    { "q": "What is the difference between a call option and a put option?", "a": "A call gives the buyer the right to buy the underlying at the strike price until expiry. A put gives the buyer the right to sell it at the strike. The seller of either option takes the matching obligation in return for the premium." },
-    { "q": "How much can I lose buying an option?", "a": "When you buy a call or a put, the most you can lose is the premium you paid plus fees, and that full loss is a common outcome if the option expires out of the money. Remember that the premium shown is usually per share, so multiply by the contract multiplier." },
-    { "q": "Why is selling options riskier than buying them?", "a": "A seller receives a fixed premium but takes on an obligation whose loss can be much larger. A short call without the shares has no upper limit on its loss, and a short put can lose almost the full strike value if the underlying falls to zero." },
-    { "q": "What are the option Greeks in simple terms?", "a": "Delta is how much the option moves for a small move in the underlying. Gamma is how fast delta changes. Theta is the value lost per day from time passing, and vega is the change for a one point move in implied volatility." },
-    { "q": "What does it mean when an option is assigned?", "a": "Assignment means the seller is required to fulfil the contract because a holder exercised. For a physically settled stock option, the seller of a call delivers shares at the strike and the seller of a put buys shares at the strike." },
-    { "q": "Can these skills tell me which options to trade?", "a": "No. They teach how options work and help check the arithmetic of a position. They never recommend trades or place orders, and you should talk with a licensed professional before trading real money." }
+    {
+      "q": "What is the difference between a call option and a put option?",
+      "a": "A call gives the buyer the right to buy the underlying at the strike price until expiry. A put gives the buyer the right to sell it at the strike. The seller of either option takes the matching obligation in return for the premium."
+    },
+    {
+      "q": "How much can you lose buying options?",
+      "a": "When you buy a call or a put, the most you can lose is the premium you paid plus fees, and losing all of it is a common outcome when an option expires out of the money. The premium shown is usually per share, so multiply it by the contract multiplier (often 100) to get the money at risk."
+    },
+    {
+      "q": "Is selling options riskier than buying them?",
+      "a": "A seller receives a fixed premium but takes on an obligation whose loss can be much larger. A short call without the shares has no upper limit on its loss, and a short put can lose almost the full strike value if the underlying falls to zero."
+    },
+    {
+      "q": "What are the option Greeks in simple terms?",
+      "a": "Delta is how much the option price moves for a small move in the underlying. Gamma is how fast delta changes. Theta is the value lost per day from time passing, and vega is the change in price for a one point move in implied volatility."
+    },
+    {
+      "q": "What happens when an option is assigned?",
+      "a": "Assignment means the seller must fulfil the contract because a holder exercised. For a physically settled stock option, the seller of a call delivers shares at the strike and the seller of a put buys shares at the strike; for a cash-settled option, money changes hands instead."
+    },
+    {
+      "q": "What is IV crush in options?",
+      "a": "IV crush is the drop in implied volatility, and so in option premiums, that often follows a scheduled event such as an earnings report once the uncertainty has passed. A buyer can be right about the direction of the move and still lose money if the fall in implied volatility outweighs the gain."
+    }
   ]
 }
