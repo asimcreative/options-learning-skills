@@ -1,10 +1,10 @@
 ---
 name: theta-time-decay
-description: "Explains theta and time decay: how much value an option loses per day with nothing else changing, why decay is uneven and speeds up for near-the-money options close to expiry, how weekends and quiet days are treated, and what decay means for buyers and sellers. Use when someone asks \"what is theta\", \"why is my option losing value every day\", \"time decay explained\", \"does theta speed up near expiry\", \"how much do I lose per day holding this option\", or is weighing short-dated against longer-dated options."
+description: "Explains theta and option time decay: how much value an option loses per day with nothing else changing, why decay is uneven and speeds up for near-the-money options close to expiration, how weekends are treated, and what decay means for buyers and sellers. Use when someone asks 'what is theta', 'why is my option losing value every day', 'time decay explained', 'does theta speed up near expiration', 'how much do I lose per day holding this option', or is weighing short-dated against longer-dated options."
 license: MIT
 ---
 
-# Theta and Time Decay
+# Option Theta and Time Decay Explained
 
 An option is a wasting asset. Each day that passes without the move the buyer hoped for, part of the time value disappears. Theta is the estimate of how much. Buyers pay it, sellers collect it, and neither gets it for free. This skill helps a learner measure decay on their own contracts and see why it is not a straight line.
 

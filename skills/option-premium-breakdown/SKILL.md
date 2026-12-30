@@ -1,10 +1,10 @@
 ---
 name: option-premium-breakdown
-description: Splits an option's price into intrinsic value and time value, labels it in, at or out of the money, and explains what pushes the premium up or down (underlying price, time left, implied volatility, interest rates, dividends). Use when someone asks "why is this option so expensive", "what is intrinsic value", "what is extrinsic value", "what does out of the money mean", "why did my option lose value when the stock went up", or wants to understand a premium before learning the Greeks.
+description: "Splits an option's price into intrinsic value and time (extrinsic) value, labels it in the money, at the money or out of the money, and explains what moves the premium: the underlying price, time left, implied volatility, interest rates and dividends. Use when someone asks 'how are options priced', 'why is this option so expensive', 'what is intrinsic value', 'what is extrinsic value', 'what does out of the money mean', 'why did my option lose value when the stock went up', or wants to understand a premium before the Greeks."
 license: MIT
 ---
 
-# Option Premium Breakdown
+# Option Premium: Intrinsic Value and Time Value
 
 Every option price has two parts. One part is what the option would be worth if it were exercised this second. The other is what buyers pay for the chance of more. Seeing these two parts on a real quote explains most surprises beginners have, such as a call that loses money on a day the stock rises.
 
@@ -50,7 +50,7 @@ Hypothetical stock at 105. Midpoint prices for the same expiry, 30 days out:
 
 | Option | Premium | Intrinsic | Time value | Label |
 |---|---|---|---|---|
-| 95 call | 11.20 | 10.00 | 1.20 | ITM |
+| 95 call | 10.80 | 10.00 | 0.80 | ITM |
 | 105 call | 3.60 | 0.00 (at the strike) | 3.60 | ATM |
 | 115 call | 0.70 | 0.00 | 0.70 | OTM |
 | 115 put | 10.40 | 10.00 | 0.40 | ITM |
@@ -59,7 +59,8 @@ Points to draw out with the user:
 
 - Time value is largest near the money. Deep ITM and far OTM options carry less, because the outcome is less in doubt.
 - The OTM call is cheap in money but is entirely time value. If the stock stays at 105 until expiry, the holder loses all of it.
-- The 95 call buyer pays 1.20 per share for the chance of more, on top of the 10.00 that is already "real".
+- The 95 call buyer pays 0.80 per share for the chance of more, on top of the 10.00 that is already "real".
+- The 115 call and the 115 put share a strike, so their time values are close (0.70 and 0.40). The small gap comes from interest on the strike, which is put-call parity at work; see the section on it below.
 
 ## What moves the premium
 

@@ -1,10 +1,10 @@
 ---
 name: payoff-diagram-builder
-description: Builds an at-expiry profit and loss table and a simple payoff diagram for single options, stock plus options, and multi-leg positions, and reads off maximum gain, maximum loss and breakeven prices. Use when someone asks "draw the payoff diagram", "what is my max loss on this option", "where is breakeven", "show profit at different prices", "payoff of a spread", or wants to see what a position pays before trading it.
+description: "Builds an at-expiration profit and loss table and payoff diagram for single options, stock plus options and multi-leg spreads, with a small included script, and reads off maximum gain, maximum loss and breakeven prices in money. Use when someone asks 'draw the payoff diagram', 'options profit calculator', 'what is my max loss on this option', 'where is my breakeven', 'show profit at different stock prices', 'payoff of a spread', or wants to see what a position pays before trading it."
 license: MIT
 ---
 
-# Payoff Diagram Builder
+# Option Payoff Diagram and Profit Table
 
 A payoff diagram shows profit or loss at expiry across a range of underlying prices. It is the single best tool for seeing what a position really is, because it ignores opinions and shows only arithmetic. This skill builds the table by hand or with the included script, then reads the three numbers that matter: worst case, best case and breakeven.
 
@@ -39,7 +39,18 @@ S is the underlying price at expiry and K the strike. Multiply each by contracts
 3. Always include a price of zero. For short puts and long stock this row shows the real worst case.
 4. Compute each leg and the total for every row.
 
-The script [payoff.mjs](payoff.mjs) does this. Save the legs as JSON and run `node payoff.mjs legs.json` or pass a low, high and step. It also prints the value at zero and warns when losses keep growing as price rises.
+The script [payoff.mjs](payoff.mjs) does this. Save the legs as JSON and run `node payoff.mjs legs.json`, or pass a low, high and step: `node payoff.mjs legs.json 80 130 5`. It adds every strike as a row, prints the value at a price of zero, lists the breakevens, and warns when losses keep growing as price rises. It checks each leg and stops with a message if a type, side, strike or premium is missing.
+
+Leg format, one object per leg:
+
+```json
+[
+  { "type": "stock", "side": "long", "premium": 50, "qty": 100 },
+  { "type": "call", "side": "short", "strike": 55, "premium": 1.5, "qty": 1, "multiplier": 100 }
+]
+```
+
+For a stock leg, `premium` is the entry price and `qty` is the number of shares (multiplier 1). For an option leg, `qty` is contracts and `multiplier` defaults to 100, so set it whenever the contract differs.
 
 ## Worked example: a long call
 

@@ -1,10 +1,10 @@
 ---
 name: gamma-explained
-description: Explains gamma as the speed at which delta changes, why it peaks for at-the-money options close to expiry, why long options gain from it and short options suffer from it, and how to estimate a position's exposure after a larger move. Use when someone asks "what is gamma", "why did my delta jump", "gamma risk near expiry", "why are short options dangerous on expiration week", "long gamma vs short gamma", or sees a fast change in a position's profit and loss they cannot explain with delta alone.
+description: "Explains option gamma as the speed at which delta changes, why it peaks for at-the-money options close to expiration, why long options gain from it and short options suffer from it, and how to estimate a position's exposure after a larger move. Use when someone asks 'what is gamma in options', 'why did my delta jump', 'gamma risk near expiration', 'why are short options dangerous in expiration week', 'long gamma vs short gamma', or sees a fast profit and loss change that delta alone cannot explain."
 license: MIT
 ---
 
-# Gamma Explained
+# Option Gamma Explained
 
 If delta is the speed of an option's price, gamma is how hard the accelerator is pressed. It measures how much delta changes for a one-unit move in the underlying. Gamma is why a position that felt calm on Monday can swing wildly by Thursday. This skill teaches gamma through examples a learner can check on a chain.
 
@@ -49,9 +49,9 @@ Hypothetical comparison, both at the money:
 | Days left | Delta | Gamma (illustrative) |
 |---|---|---|
 | 60 | 0.52 | 0.03 |
-| 7 | 0.51 | 0.12 |
+| 7 | 0.51 | 0.09 |
 
-Same delta, very different behaviour. The 7-day option's exposure can flip from small to large within one ordinary move.
+Same delta, very different behaviour. In a standard model, at-the-money gamma grows roughly with one over the square root of time left, so cutting 60 days to 7 about triples it (the square root of 60/7 is about 2.9). The 7-day option's exposure can flip from small to large within one ordinary move, and in the last day or two the effect is far stronger.
 
 ## Why expiry week is risky for sellers
 

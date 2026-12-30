@@ -1,10 +1,10 @@
 ---
 name: naked-option-selling-risks
-description: "Explains, with stress tests, why selling options without the shares, cash or a protective option behind them carries large or unlimited loss: gap scenarios, margin that grows as the trade goes wrong, forced liquidation, short squeezes and the \"small wins, rare huge loss\" pattern. Use when someone asks \"is selling naked options safe\", \"how much can I lose selling a naked call\", \"uncovered options risk\", \"why did my margin requirement jump\", \"selling options for income\", or is thinking about short options without cover."
+description: "Explains, with stress tests, why selling options without the shares, cash or a protective option behind them carries large or unlimited loss: overnight gaps, margin that grows as the trade goes wrong, forced liquidation, short squeezes and the small-wins, rare-huge-loss pattern. Use when someone asks 'is selling naked options safe', 'how much can I lose selling a naked call', 'naked put risk', 'uncovered options risk', 'why did my margin requirement jump', 'selling options for income', or is thinking about short options without cover."
 license: MIT
 ---
 
-# Naked Option Selling Risks
+# Risks of Selling Naked Options
 
 Selling an option without owning the underlying, holding the cash to buy it, or holding another option to cap the loss is called selling naked or uncovered. The seller collects a premium that is fixed and small. The loss is not fixed. For a naked call it has no upper limit. This skill does not teach how to sell naked options. It teaches the learner to measure the risk honestly, so they understand why brokers restrict this and why many professionals avoid it or size it with great care.
 

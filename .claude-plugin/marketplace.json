@@ -1,6 +1,6 @@
 {
   "name": "options-learning-skills",
-  "description": "Learning how options work: payoffs, the Greeks in plain words, assignment and the risks of selling. 19 skills.",
+  "description": "Learning options trading from zero: calls and puts, the options chain, payoff diagrams, the Greeks, assignment and the real risks of selling. 19 skills.",
   "owner": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -9,7 +9,7 @@
     {
       "name": "options-learning-skills",
       "source": "./",
-      "description": "Learning how options work: payoffs, the Greeks in plain words, assignment and the risks of selling. 19 skills.",
+      "description": "Learning options trading from zero: calls and puts, the options chain, payoff diagrams, the Greeks, assignment and the real risks of selling. 19 skills.",
       "category": "productivity"
     }
   ]

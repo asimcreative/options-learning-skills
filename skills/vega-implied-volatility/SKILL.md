@@ -1,10 +1,10 @@
 ---
 name: vega-implied-volatility
-description: "Teaches implied volatility and vega: what implied volatility measures, how to turn it into a rough expected move, how vega sizes the effect of a volatility change on a premium, and why premiums often drop after earnings or other scheduled news (volatility crush). Use when someone asks \"what is implied volatility\", \"what is vega\", \"IV crush\", \"why did my option drop after earnings\", \"is IV high right now\", \"expected move from options\", or compares implied with historical volatility."
+description: "Teaches implied volatility and vega: what IV measures, how to turn it into a rough expected move, how vega sizes the effect of a volatility change on a premium, implied versus historical volatility, skew, and why premiums often drop after earnings (IV crush). Use when someone asks 'what is implied volatility', 'what is vega', 'what is IV crush', 'why did my option drop after earnings', 'is IV high right now', 'how to calculate the expected move from options', or compares implied with historical volatility."
 license: MIT
 ---
 
-# Vega and Implied Volatility
+# Implied Volatility and Vega Explained
 
 Implied volatility is the market's price for movement. It is not a forecast that will come true; it is the number that, fed into a pricing model, matches what people are paying for the option today. Vega tells you how much the option's price changes if that number moves by one point. Together they explain the most common beginner shock in options: being right about direction and still losing money.
 
@@ -54,14 +54,15 @@ Before a scheduled event, IV on near-dated options is often raised, because the 
 Worked example, hypothetical numbers:
 
 ```text
-before earnings: stock 100, 100 call at 6.00, IV 70%, vega 0.10
-after earnings:  stock 104, IV 35%
-delta effect:    about +0.52 x 4 = +2.08
-vega effect:     about -35 x 0.10 = -3.50
-rough new price: 6.00 + 2.08 - 3.50 = about 4.58
+before earnings: stock 100, 100 call at 6.70, 21 days left, IV 70%, delta 0.53, vega 0.095
+after earnings:  stock 104, 20 days left, IV 35%
+delta effect:    about +0.53 x 4 = +2.12
+vega effect:     about -35 x 0.095 = -3.33
+rough new price: 6.70 + 2.12 - 3.33 = about 5.49
+full repricing:  about 5.71 (standard model, no rates or dividends)
 ```
 
-The stock rose 4% and the call lost about a quarter of its value. The market had priced a move larger than the one that happened. The estimate is rough because delta and vega both shift during the change; it is meant to show which force was bigger.
+The stock rose 4% and the call still lost about 15% of its value (6.70 to about 5.71). The market had priced a move larger than the one that happened. The quick estimate misses by about 0.20 because delta grows during the rise (gamma) and vega shifts as IV falls; it is meant to show which force was bigger, and a pricing calculator gives the fuller answer.
 
 Ask the user, before any event trade they are studying: what move is priced in, and what happens to their position if the move is smaller than that?
 

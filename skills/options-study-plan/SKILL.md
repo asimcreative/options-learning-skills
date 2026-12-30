@@ -1,10 +1,10 @@
 ---
 name: options-study-plan
-description: "Builds a personal step-by-step plan for learning options from zero, ordered so each idea rests on the last: contract basics, premiums, payoffs, each Greek, buying, covered selling, spreads, assignment and expiry, then paper practice, with a quick check at each step. Use when someone says \"I want to learn options\", \"where do I start with options\", \"options for beginners\", \"teach me options step by step\", \"options learning roadmap\", or does not know what to study next."
+description: "Builds a personal step-by-step plan for learning options from zero, ordered so each idea rests on the last: contract basics, premiums, the options chain, payoffs, each Greek, buying, covered selling, spreads, assignment and expiration, then paper practice, with a short check at each step. Use when someone says 'I want to learn options', 'where do I start with options trading', 'options for beginners', 'teach me options step by step', 'options learning roadmap', or does not know what to study next."
 license: MIT
 ---
 
-# Options Study Plan
+# Learn Options Step by Step: A Beginner Study Plan
 
 Options look hard because people meet them out of order: a strategy video first, a Greek second, the contract itself last. The fix is a sequence where each step only uses ideas already learned. This skill finds where the learner stands, builds the sequence, and checks understanding before moving on. It links to the other skills in this collection for each step.
 
